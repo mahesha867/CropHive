@@ -1,0 +1,28 @@
+from django.conf import settings
+from django.conf.urls.static import static
+from django.contrib import admin
+from django.urls import include, path
+from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
+
+urlpatterns = [
+    path("admin/", admin.site.urls),
+    path("api/v1/", include("apps.core.urls")),
+    path("api/v1/", include("apps.users.urls")),
+    path("api/v1/", include("apps.farmers.urls")),
+    path("api/v1/", include("apps.buyers.urls")),
+    path("api/v1/", include("apps.crops.urls")),
+    path("api/v1/", include("apps.quality.urls")),
+    path("api/v1/", include("apps.orders.urls")),
+    path("api/v1/", include("apps.pricing.urls")),
+    path("api/v1/", include("apps.aggregation.urls")),
+    path("api/v1/", include("apps.logistics.urls")),
+    path("api/v1/", include("apps.forecasting.urls")),
+    path("api/v1/", include("apps.payments.urls")),
+    path("api/v1/", include("apps.trust.urls")),
+    path("api/v1/", include("apps.services.urls")),
+    path("api/schema/", SpectacularAPIView.as_view(), name="schema"),
+    path("api/docs/", SpectacularSwaggerView.as_view(url_name="schema"), name="swagger-ui"),
+]
+
+if settings.DEBUG:
+    urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

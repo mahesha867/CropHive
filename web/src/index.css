@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-agri-deep: #133c29;
+  --color-agri-green: #1b4332;
+  --color-agri-emerald: #2d6a4f;
+  --color-agri-mint: #eaf2ec;
+}
+
+@layer base {
+  body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #e3efe6 0%, #f5f7f2 52%, #d5e6da 100%);
+    background-attachment: fixed;
+    color: #14281d;
+  }
+
+  button,
+  a,
+  input,
+  select {
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+  }
+
+  input:focus,
+  select:focus {
+    outline: none;
+    border-color: #2d6a4f;
+    box-shadow: 0 0 0 2px rgba(45, 106, 79, 0.22);
+  }
+}
+
+.glass-header {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(19, 60, 41, 0.08);
+  box-shadow: 0 4px 20px rgba(19, 60, 41, 0.06);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 30px rgba(19, 60, 41, 0.07);
+}
+
+.glass-subtle {
+  background: rgba(234, 242, 236, 0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(19, 60, 41, 0.08);
+}

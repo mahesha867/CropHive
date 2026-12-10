@@ -1,0 +1,781 @@
+week_start,crop,state,unit,week_of_year,is_festival,rainfall_mm,demand_qty,is_synthetic_demo
+2024-01-01,Tomato,Tamil Nadu,kg,1,0,34.47,17673.09,True
+2024-01-08,Tomato,Tamil Nadu,kg,2,1,35.42,22781.81,True
+2024-01-15,Tomato,Tamil Nadu,kg,3,1,0.0,21597.55,True
+2024-01-22,Tomato,Tamil Nadu,kg,4,0,20.01,19479.84,True
+2024-01-29,Tomato,Tamil Nadu,kg,5,0,14.86,19482.03,True
+2024-02-05,Tomato,Tamil Nadu,kg,6,0,22.63,21015.94,True
+2024-02-12,Tomato,Tamil Nadu,kg,7,0,10.37,21593.4,True
+2024-02-19,Tomato,Tamil Nadu,kg,8,0,13.21,20450.75,True
+2024-02-26,Tomato,Tamil Nadu,kg,9,0,10.59,20624.7,True
+2024-03-04,Tomato,Tamil Nadu,kg,10,0,15.83,21479.61,True
+2024-03-11,Tomato,Tamil Nadu,kg,11,0,2.78,21178.03,True
+2024-03-18,Tomato,Tamil Nadu,kg,12,0,19.96,21660.22,True
+2024-03-25,Tomato,Tamil Nadu,kg,13,0,1.02,21570.46,True
+2024-04-01,Tomato,Tamil Nadu,kg,14,0,13.99,22088.6,True
+2024-04-08,Tomato,Tamil Nadu,kg,15,0,14.53,22086.49,True
+2024-04-15,Tomato,Tamil Nadu,kg,16,0,37.78,21384.94,True
+2024-04-22,Tomato,Tamil Nadu,kg,17,0,8.91,20945.18,True
+2024-04-29,Tomato,Tamil Nadu,kg,18,0,25.87,22152.3,True
+2024-05-06,Tomato,Tamil Nadu,kg,19,0,20.91,20500.87,True
+2024-05-13,Tomato,Tamil Nadu,kg,20,0,16.52,21302.36,True
+2024-05-20,Tomato,Tamil Nadu,kg,21,0,39.73,20919.3,True
+2024-05-27,Tomato,Tamil Nadu,kg,22,0,27.44,20360.69,True
+2024-06-03,Tomato,Tamil Nadu,kg,23,0,41.58,19992.57,True
+2024-06-10,Tomato,Tamil Nadu,kg,24,0,55.46,19619.59,True
+2024-06-17,Tomato,Tamil Nadu,kg,25,0,57.97,19118.54,True
+2024-06-24,Tomato,Tamil Nadu,kg,26,0,58.04,19129.53,True
+2024-07-01,Tomato,Tamil Nadu,kg,27,0,41.7,18049.96,True
+2024-07-08,Tomato,Tamil Nadu,kg,28,0,57.94,17431.4,True
+2024-07-15,Tomato,Tamil Nadu,kg,29,0,64.42,18591.24,True
+2024-07-22,Tomato,Tamil Nadu,kg,30,0,61.13,17853.63,True
+2024-07-29,Tomato,Tamil Nadu,kg,31,0,54.75,16580.66,True
+2024-08-05,Tomato,Tamil Nadu,kg,32,0,79.87,16938.15,True
+2024-08-12,Tomato,Tamil Nadu,kg,33,0,88.95,16815.42,True
+2024-08-19,Tomato,Tamil Nadu,kg,34,0,78.22,15677.66,True
+2024-08-26,Tomato,Tamil Nadu,kg,35,0,94.13,15681.16,True
+2024-09-02,Tomato,Tamil Nadu,kg,36,0,69.4,14856.48,True
+2024-09-09,Tomato,Tamil Nadu,kg,37,0,73.97,15931.66,True
+2024-09-16,Tomato,Tamil Nadu,kg,38,0,86.42,16021.67,True
+2024-09-23,Tomato,Tamil Nadu,kg,39,0,78.71,15640.15,True
+2024-09-30,Tomato,Tamil Nadu,kg,40,0,89.91,15355.79,True
+2024-10-07,Tomato,Tamil Nadu,kg,41,0,85.9,15205.12,True
+2024-10-14,Tomato,Tamil Nadu,kg,42,0,73.56,15559.59,True
+2024-10-21,Tomato,Tamil Nadu,kg,43,1,60.59,19625.52,True
+2024-10-28,Tomato,Tamil Nadu,kg,44,1,65.89,19529.55,True
+2024-11-04,Tomato,Tamil Nadu,kg,45,1,73.49,20129.71,True
+2024-11-11,Tomato,Tamil Nadu,kg,46,0,71.57,16823.16,True
+2024-11-18,Tomato,Tamil Nadu,kg,47,0,54.1,17196.38,True
+2024-11-25,Tomato,Tamil Nadu,kg,48,0,34.32,16600.55,True
+2024-12-02,Tomato,Tamil Nadu,kg,49,0,33.95,17336.87,True
+2024-12-09,Tomato,Tamil Nadu,kg,50,0,49.8,17833.45,True
+2024-12-16,Tomato,Tamil Nadu,kg,51,0,35.64,19863.57,True
+2024-12-23,Tomato,Tamil Nadu,kg,52,0,31.15,19908.01,True
+2024-12-30,Tomato,Tamil Nadu,kg,1,0,19.61,19677.96,True
+2025-01-06,Tomato,Tamil Nadu,kg,2,1,15.01,23264.5,True
+2025-01-13,Tomato,Tamil Nadu,kg,3,1,32.36,22695.45,True
+2025-01-20,Tomato,Tamil Nadu,kg,4,0,23.69,21282.7,True
+2025-01-27,Tomato,Tamil Nadu,kg,5,0,7.93,20459.06,True
+2025-02-03,Tomato,Tamil Nadu,kg,6,0,12.95,21478.69,True
+2025-02-10,Tomato,Tamil Nadu,kg,7,0,12.37,22201.52,True
+2025-02-17,Tomato,Tamil Nadu,kg,8,0,26.82,22301.11,True
+2025-02-24,Tomato,Tamil Nadu,kg,9,0,0.0,22848.17,True
+2025-03-03,Tomato,Tamil Nadu,kg,10,0,7.93,23898.17,True
+2025-03-10,Tomato,Tamil Nadu,kg,11,0,15.02,23329.24,True
+2025-03-17,Tomato,Tamil Nadu,kg,12,0,22.85,22319.57,True
+2025-03-24,Tomato,Tamil Nadu,kg,13,0,0.0,22560.87,True
+2025-03-31,Tomato,Tamil Nadu,kg,14,0,2.92,22238.27,True
+2025-04-07,Tomato,Tamil Nadu,kg,15,0,17.2,23020.3,True
+2025-04-14,Tomato,Tamil Nadu,kg,16,0,0.0,22350.34,True
+2025-04-21,Tomato,Tamil Nadu,kg,17,0,18.82,23538.55,True
+2025-04-28,Tomato,Tamil Nadu,kg,18,0,42.44,24841.42,True
+2025-05-05,Tomato,Tamil Nadu,kg,19,0,27.25,21797.32,True
+2025-05-12,Tomato,Tamil Nadu,kg,20,0,0.83,22430.68,True
+2025-05-19,Tomato,Tamil Nadu,kg,21,0,21.06,21633.17,True
+2025-05-26,Tomato,Tamil Nadu,kg,22,0,28.08,21496.16,True
+2025-06-02,Tomato,Tamil Nadu,kg,23,0,52.97,21352.19,True
+2025-06-09,Tomato,Tamil Nadu,kg,24,0,43.1,20116.93,True
+2025-06-16,Tomato,Tamil Nadu,kg,25,0,29.73,20123.74,True
+2025-06-23,Tomato,Tamil Nadu,kg,26,0,53.93,21351.91,True
+2025-06-30,Tomato,Tamil Nadu,kg,27,0,60.75,20391.69,True
+2025-07-07,Tomato,Tamil Nadu,kg,28,0,57.6,18442.24,True
+2025-07-14,Tomato,Tamil Nadu,kg,29,0,56.14,18396.72,True
+2025-07-21,Tomato,Tamil Nadu,kg,30,0,97.07,17969.07,True
+2025-07-28,Tomato,Tamil Nadu,kg,31,0,85.0,17575.67,True
+2025-08-04,Tomato,Tamil Nadu,kg,32,0,89.1,18197.24,True
+2025-08-11,Tomato,Tamil Nadu,kg,33,0,78.54,17618.86,True
+2025-08-18,Tomato,Tamil Nadu,kg,34,0,74.54,17735.73,True
+2025-08-25,Tomato,Tamil Nadu,kg,35,0,78.38,16340.47,True
+2025-09-01,Tomato,Tamil Nadu,kg,36,0,69.37,17200.71,True
+2025-09-08,Tomato,Tamil Nadu,kg,37,0,103.95,17092.9,True
+2025-09-15,Tomato,Tamil Nadu,kg,38,0,83.28,17134.31,True
+2025-09-22,Tomato,Tamil Nadu,kg,39,0,99.51,17087.96,True
+2025-09-29,Tomato,Tamil Nadu,kg,40,0,77.47,17779.05,True
+2025-10-06,Tomato,Tamil Nadu,kg,41,0,85.56,18191.45,True
+2025-10-13,Tomato,Tamil Nadu,kg,42,0,80.12,16356.83,True
+2025-10-20,Tomato,Tamil Nadu,kg,43,1,58.52,21867.57,True
+2025-10-27,Tomato,Tamil Nadu,kg,44,1,92.21,20795.3,True
+2025-11-03,Tomato,Tamil Nadu,kg,45,1,63.12,22264.45,True
+2025-11-10,Tomato,Tamil Nadu,kg,46,0,50.3,17653.87,True
+2025-11-17,Tomato,Tamil Nadu,kg,47,0,66.9,18373.66,True
+2025-11-24,Tomato,Tamil Nadu,kg,48,0,54.51,18928.79,True
+2025-12-01,Tomato,Tamil Nadu,kg,49,0,53.87,20472.27,True
+2025-12-08,Tomato,Tamil Nadu,kg,50,0,46.09,20353.03,True
+2025-12-15,Tomato,Tamil Nadu,kg,51,0,15.58,20297.04,True
+2025-12-22,Tomato,Tamil Nadu,kg,52,0,25.31,19903.45,True
+2025-12-29,Tomato,Tamil Nadu,kg,1,0,20.28,20989.31,True
+2026-01-05,Tomato,Tamil Nadu,kg,2,1,37.4,23957.6,True
+2026-01-12,Tomato,Tamil Nadu,kg,3,1,22.64,24994.52,True
+2026-01-19,Tomato,Tamil Nadu,kg,4,0,14.54,23237.52,True
+2026-01-26,Tomato,Tamil Nadu,kg,5,0,21.52,23867.15,True
+2026-02-02,Tomato,Tamil Nadu,kg,6,0,10.23,22762.85,True
+2026-02-09,Tomato,Tamil Nadu,kg,7,0,6.9,23764.39,True
+2026-02-16,Tomato,Tamil Nadu,kg,8,0,9.72,23096.68,True
+2026-02-23,Tomato,Tamil Nadu,kg,9,0,7.25,24287.42,True
+2026-03-02,Tomato,Tamil Nadu,kg,10,0,35.5,25674.88,True
+2026-03-09,Tomato,Tamil Nadu,kg,11,0,0.0,24269.38,True
+2026-03-16,Tomato,Tamil Nadu,kg,12,0,0.0,24154.17,True
+2026-03-23,Tomato,Tamil Nadu,kg,13,0,9.95,25500.21,True
+2026-03-30,Tomato,Tamil Nadu,kg,14,0,0.0,24162.5,True
+2026-04-06,Tomato,Tamil Nadu,kg,15,0,0.0,24467.18,True
+2026-04-13,Tomato,Tamil Nadu,kg,16,0,0.0,24104.36,True
+2026-04-20,Tomato,Tamil Nadu,kg,17,0,4.54,24271.23,True
+2026-04-27,Tomato,Tamil Nadu,kg,18,0,0.0,23091.17,True
+2026-05-04,Tomato,Tamil Nadu,kg,19,0,47.83,22986.84,True
+2026-05-11,Tomato,Tamil Nadu,kg,20,0,13.25,24964.51,True
+2026-05-18,Tomato,Tamil Nadu,kg,21,0,65.68,22492.7,True
+2026-05-25,Tomato,Tamil Nadu,kg,22,0,31.01,23247.45,True
+2026-06-01,Tomato,Tamil Nadu,kg,23,0,60.92,21932.58,True
+2026-06-08,Tomato,Tamil Nadu,kg,24,0,42.06,22826.29,True
+2026-06-15,Tomato,Tamil Nadu,kg,25,0,55.04,21607.05,True
+2026-06-22,Tomato,Tamil Nadu,kg,26,0,52.97,20493.08,True
+2026-06-29,Tomato,Tamil Nadu,kg,27,0,56.33,20896.32,True
+2026-07-06,Tomato,Tamil Nadu,kg,28,0,66.37,20299.56,True
+2026-07-13,Tomato,Tamil Nadu,kg,29,0,73.38,21052.04,True
+2026-07-20,Tomato,Tamil Nadu,kg,30,0,73.39,20217.73,True
+2026-07-27,Tomato,Tamil Nadu,kg,31,0,75.58,19629.83,True
+2026-08-03,Tomato,Tamil Nadu,kg,32,0,69.26,19551.95,True
+2026-08-10,Tomato,Tamil Nadu,kg,33,0,79.25,20559.29,True
+2026-08-17,Tomato,Tamil Nadu,kg,34,0,101.28,19096.37,True
+2026-08-24,Tomato,Tamil Nadu,kg,35,0,74.68,17825.97,True
+2026-08-31,Tomato,Tamil Nadu,kg,36,0,99.0,18669.62,True
+2026-09-07,Tomato,Tamil Nadu,kg,37,0,90.76,17125.6,True
+2026-09-14,Tomato,Tamil Nadu,kg,38,0,95.84,18659.7,True
+2026-09-21,Tomato,Tamil Nadu,kg,39,0,70.51,17994.5,True
+2026-09-28,Tomato,Tamil Nadu,kg,40,0,85.57,18424.3,True
+2026-10-05,Tomato,Tamil Nadu,kg,41,0,76.91,18415.19,True
+2026-10-12,Tomato,Tamil Nadu,kg,42,0,74.9,18752.29,True
+2026-10-19,Tomato,Tamil Nadu,kg,43,1,92.6,20234.91,True
+2026-10-26,Tomato,Tamil Nadu,kg,44,1,68.68,22455.65,True
+2026-11-02,Tomato,Tamil Nadu,kg,45,1,71.27,22348.43,True
+2026-11-09,Tomato,Tamil Nadu,kg,46,0,42.51,19938.23,True
+2026-11-16,Tomato,Tamil Nadu,kg,47,0,79.91,18957.39,True
+2026-11-23,Tomato,Tamil Nadu,kg,48,0,64.94,20213.93,True
+2026-11-30,Tomato,Tamil Nadu,kg,49,0,49.09,20104.8,True
+2026-12-07,Tomato,Tamil Nadu,kg,50,0,40.99,22229.43,True
+2026-12-14,Tomato,Tamil Nadu,kg,51,0,47.17,22983.39,True
+2026-12-21,Tomato,Tamil Nadu,kg,52,0,49.56,22501.14,True
+2024-01-01,Onion,Maharashtra,kg,1,0,51.74,26962.81,True
+2024-01-08,Onion,Maharashtra,kg,2,1,36.35,31415.69,True
+2024-01-15,Onion,Maharashtra,kg,3,1,23.08,31522.02,True
+2024-01-22,Onion,Maharashtra,kg,4,0,30.35,26843.4,True
+2024-01-29,Onion,Maharashtra,kg,5,0,24.45,28343.59,True
+2024-02-05,Onion,Maharashtra,kg,6,0,26.14,29761.02,True
+2024-02-12,Onion,Maharashtra,kg,7,0,31.43,30137.75,True
+2024-02-19,Onion,Maharashtra,kg,8,0,0.0,29659.9,True
+2024-02-26,Onion,Maharashtra,kg,9,0,0.0,29491.9,True
+2024-03-04,Onion,Maharashtra,kg,10,0,23.43,30941.1,True
+2024-03-11,Onion,Maharashtra,kg,11,0,0.0,29413.69,True
+2024-03-18,Onion,Maharashtra,kg,12,0,5.69,29333.15,True
+2024-03-25,Onion,Maharashtra,kg,13,0,0.0,30992.49,True
+2024-04-01,Onion,Maharashtra,kg,14,0,21.46,31309.49,True
+2024-04-08,Onion,Maharashtra,kg,15,0,0.0,30940.5,True
+2024-04-15,Onion,Maharashtra,kg,16,0,12.95,30942.51,True
+2024-04-22,Onion,Maharashtra,kg,17,0,34.45,28197.15,True
+2024-04-29,Onion,Maharashtra,kg,18,0,11.38,30734.07,True
+2024-05-06,Onion,Maharashtra,kg,19,0,3.3,31380.73,True
+2024-05-13,Onion,Maharashtra,kg,20,0,30.83,30406.56,True
+2024-05-20,Onion,Maharashtra,kg,21,0,23.96,30012.19,True
+2024-05-27,Onion,Maharashtra,kg,22,0,48.25,29013.03,True
+2024-06-03,Onion,Maharashtra,kg,23,0,42.99,28628.5,True
+2024-06-10,Onion,Maharashtra,kg,24,0,34.64,27748.7,True
+2024-06-17,Onion,Maharashtra,kg,25,0,47.99,27840.98,True
+2024-06-24,Onion,Maharashtra,kg,26,0,66.57,25874.12,True
+2024-07-01,Onion,Maharashtra,kg,27,0,57.68,28048.46,True
+2024-07-08,Onion,Maharashtra,kg,28,0,54.67,25192.73,True
+2024-07-15,Onion,Maharashtra,kg,29,0,70.15,26480.82,True
+2024-07-22,Onion,Maharashtra,kg,30,0,71.66,26561.28,True
+2024-07-29,Onion,Maharashtra,kg,31,0,85.22,25659.62,True
+2024-08-05,Onion,Maharashtra,kg,32,0,84.57,26844.64,True
+2024-08-12,Onion,Maharashtra,kg,33,0,77.96,22020.59,True
+2024-08-19,Onion,Maharashtra,kg,34,0,101.65,23354.46,True
+2024-08-26,Onion,Maharashtra,kg,35,0,85.13,24969.02,True
+2024-09-02,Onion,Maharashtra,kg,36,0,65.48,22136.22,True
+2024-09-09,Onion,Maharashtra,kg,37,0,65.78,22500.14,True
+2024-09-16,Onion,Maharashtra,kg,38,0,89.98,23818.78,True
+2024-09-23,Onion,Maharashtra,kg,39,0,87.15,21812.72,True
+2024-09-30,Onion,Maharashtra,kg,40,0,54.68,23408.15,True
+2024-10-07,Onion,Maharashtra,kg,41,0,74.76,23959.81,True
+2024-10-14,Onion,Maharashtra,kg,42,0,86.34,23815.7,True
+2024-10-21,Onion,Maharashtra,kg,43,1,84.06,28837.46,True
+2024-10-28,Onion,Maharashtra,kg,44,1,77.89,28167.61,True
+2024-11-04,Onion,Maharashtra,kg,45,1,65.57,29456.9,True
+2024-11-11,Onion,Maharashtra,kg,46,0,73.44,24560.39,True
+2024-11-18,Onion,Maharashtra,kg,47,0,65.44,25131.66,True
+2024-11-25,Onion,Maharashtra,kg,48,0,53.16,26743.86,True
+2024-12-02,Onion,Maharashtra,kg,49,0,25.9,25034.33,True
+2024-12-09,Onion,Maharashtra,kg,50,0,27.21,24478.91,True
+2024-12-16,Onion,Maharashtra,kg,51,0,32.04,28223.16,True
+2024-12-23,Onion,Maharashtra,kg,52,0,32.01,28194.7,True
+2024-12-30,Onion,Maharashtra,kg,1,0,43.89,29915.05,True
+2025-01-06,Onion,Maharashtra,kg,2,1,25.58,35159.86,True
+2025-01-13,Onion,Maharashtra,kg,3,1,23.38,33404.45,True
+2025-01-20,Onion,Maharashtra,kg,4,0,11.34,28557.08,True
+2025-01-27,Onion,Maharashtra,kg,5,0,4.4,30197.53,True
+2025-02-03,Onion,Maharashtra,kg,6,0,21.72,32797.72,True
+2025-02-10,Onion,Maharashtra,kg,7,0,0.0,31814.29,True
+2025-02-17,Onion,Maharashtra,kg,8,0,0.0,32251.22,True
+2025-02-24,Onion,Maharashtra,kg,9,0,4.59,30154.77,True
+2025-03-03,Onion,Maharashtra,kg,10,0,16.43,31676.87,True
+2025-03-10,Onion,Maharashtra,kg,11,0,0.0,31383.41,True
+2025-03-17,Onion,Maharashtra,kg,12,0,0.0,33071.38,True
+2025-03-24,Onion,Maharashtra,kg,13,0,3.89,33037.81,True
+2025-03-31,Onion,Maharashtra,kg,14,0,11.94,34077.87,True
+2025-04-07,Onion,Maharashtra,kg,15,0,5.47,31116.02,True
+2025-04-14,Onion,Maharashtra,kg,16,0,24.89,32195.32,True
+2025-04-21,Onion,Maharashtra,kg,17,0,28.43,32769.63,True
+2025-04-28,Onion,Maharashtra,kg,18,0,16.9,32510.26,True
+2025-05-05,Onion,Maharashtra,kg,19,0,45.69,34033.8,True
+2025-05-12,Onion,Maharashtra,kg,20,0,27.24,31720.71,True
+2025-05-19,Onion,Maharashtra,kg,21,0,43.73,30314.38,True
+2025-05-26,Onion,Maharashtra,kg,22,0,39.42,30771.94,True
+2025-06-02,Onion,Maharashtra,kg,23,0,43.95,29508.64,True
+2025-06-09,Onion,Maharashtra,kg,24,0,25.93,27774.22,True
+2025-06-16,Onion,Maharashtra,kg,25,0,36.41,28993.23,True
+2025-06-23,Onion,Maharashtra,kg,26,0,51.05,31017.72,True
+2025-06-30,Onion,Maharashtra,kg,27,0,72.46,27535.17,True
+2025-07-07,Onion,Maharashtra,kg,28,0,67.76,27652.51,True
+2025-07-14,Onion,Maharashtra,kg,29,0,64.31,27823.4,True
+2025-07-21,Onion,Maharashtra,kg,30,0,78.95,26854.33,True
+2025-07-28,Onion,Maharashtra,kg,31,0,87.71,25624.51,True
+2025-08-04,Onion,Maharashtra,kg,32,0,78.0,29153.47,True
+2025-08-11,Onion,Maharashtra,kg,33,0,83.1,27622.8,True
+2025-08-18,Onion,Maharashtra,kg,34,0,83.5,26462.48,True
+2025-08-25,Onion,Maharashtra,kg,35,0,83.16,25457.86,True
+2025-09-01,Onion,Maharashtra,kg,36,0,75.35,25913.45,True
+2025-09-08,Onion,Maharashtra,kg,37,0,74.78,26046.25,True
+2025-09-15,Onion,Maharashtra,kg,38,0,97.73,25682.82,True
+2025-09-22,Onion,Maharashtra,kg,39,0,80.4,25782.12,True
+2025-09-29,Onion,Maharashtra,kg,40,0,78.7,26352.59,True
+2025-10-06,Onion,Maharashtra,kg,41,0,58.44,25161.01,True
+2025-10-13,Onion,Maharashtra,kg,42,0,54.03,24145.07,True
+2025-10-20,Onion,Maharashtra,kg,43,1,91.31,31558.08,True
+2025-10-27,Onion,Maharashtra,kg,44,1,62.89,29365.86,True
+2025-11-03,Onion,Maharashtra,kg,45,1,32.15,30715.02,True
+2025-11-10,Onion,Maharashtra,kg,46,0,92.63,27450.16,True
+2025-11-17,Onion,Maharashtra,kg,47,0,52.47,27919.81,True
+2025-11-24,Onion,Maharashtra,kg,48,0,35.84,27599.95,True
+2025-12-01,Onion,Maharashtra,kg,49,0,51.02,28321.11,True
+2025-12-08,Onion,Maharashtra,kg,50,0,54.49,29292.31,True
+2025-12-15,Onion,Maharashtra,kg,51,0,48.2,28755.84,True
+2025-12-22,Onion,Maharashtra,kg,52,0,46.2,31711.09,True
+2025-12-29,Onion,Maharashtra,kg,1,0,19.17,29639.05,True
+2026-01-05,Onion,Maharashtra,kg,2,1,42.44,35581.13,True
+2026-01-12,Onion,Maharashtra,kg,3,1,39.12,35843.1,True
+2026-01-19,Onion,Maharashtra,kg,4,0,35.94,32261.58,True
+2026-01-26,Onion,Maharashtra,kg,5,0,18.16,34225.18,True
+2026-02-02,Onion,Maharashtra,kg,6,0,7.74,32057.35,True
+2026-02-09,Onion,Maharashtra,kg,7,0,4.2,33904.17,True
+2026-02-16,Onion,Maharashtra,kg,8,0,0.0,34448.5,True
+2026-02-23,Onion,Maharashtra,kg,9,0,0.0,35280.64,True
+2026-03-02,Onion,Maharashtra,kg,10,0,0.0,33516.04,True
+2026-03-09,Onion,Maharashtra,kg,11,0,0.0,33664.68,True
+2026-03-16,Onion,Maharashtra,kg,12,0,8.26,34467.98,True
+2026-03-23,Onion,Maharashtra,kg,13,0,3.12,34558.45,True
+2026-03-30,Onion,Maharashtra,kg,14,0,10.04,33683.5,True
+2026-04-06,Onion,Maharashtra,kg,15,0,18.06,35369.13,True
+2026-04-13,Onion,Maharashtra,kg,16,0,16.7,35146.86,True
+2026-04-20,Onion,Maharashtra,kg,17,0,18.62,36515.39,True
+2026-04-27,Onion,Maharashtra,kg,18,0,17.43,33856.17,True
+2026-05-04,Onion,Maharashtra,kg,19,0,13.24,32828.19,True
+2026-05-11,Onion,Maharashtra,kg,20,0,11.48,32657.77,True
+2026-05-18,Onion,Maharashtra,kg,21,0,29.97,33569.54,True
+2026-05-25,Onion,Maharashtra,kg,22,0,36.04,32030.68,True
+2026-06-01,Onion,Maharashtra,kg,23,0,50.98,33172.33,True
+2026-06-08,Onion,Maharashtra,kg,24,0,43.08,31279.09,True
+2026-06-15,Onion,Maharashtra,kg,25,0,56.4,31693.75,True
+2026-06-22,Onion,Maharashtra,kg,26,0,37.2,30960.3,True
+2026-06-29,Onion,Maharashtra,kg,27,0,62.33,29628.06,True
+2026-07-06,Onion,Maharashtra,kg,28,0,65.87,28590.86,True
+2026-07-13,Onion,Maharashtra,kg,29,0,83.76,30956.53,True
+2026-07-20,Onion,Maharashtra,kg,30,0,68.49,29613.16,True
+2026-07-27,Onion,Maharashtra,kg,31,0,46.02,27637.53,True
+2026-08-03,Onion,Maharashtra,kg,32,0,74.39,27364.87,True
+2026-08-10,Onion,Maharashtra,kg,33,0,88.99,30237.44,True
+2026-08-17,Onion,Maharashtra,kg,34,0,68.28,27015.51,True
+2026-08-24,Onion,Maharashtra,kg,35,0,86.66,29338.65,True
+2026-08-31,Onion,Maharashtra,kg,36,0,70.04,27752.93,True
+2026-09-07,Onion,Maharashtra,kg,37,0,106.86,25664.21,True
+2026-09-14,Onion,Maharashtra,kg,38,0,69.34,26889.07,True
+2026-09-21,Onion,Maharashtra,kg,39,0,77.59,28183.11,True
+2026-09-28,Onion,Maharashtra,kg,40,0,85.3,25561.66,True
+2026-10-05,Onion,Maharashtra,kg,41,0,86.6,26937.4,True
+2026-10-12,Onion,Maharashtra,kg,42,0,93.21,27075.24,True
+2026-10-19,Onion,Maharashtra,kg,43,1,67.3,33217.86,True
+2026-10-26,Onion,Maharashtra,kg,44,1,80.68,33422.49,True
+2026-11-02,Onion,Maharashtra,kg,45,1,47.5,33867.81,True
+2026-11-09,Onion,Maharashtra,kg,46,0,51.18,29270.57,True
+2026-11-16,Onion,Maharashtra,kg,47,0,42.1,29928.3,True
+2026-11-23,Onion,Maharashtra,kg,48,0,44.89,28603.22,True
+2026-11-30,Onion,Maharashtra,kg,49,0,58.39,30689.97,True
+2026-12-07,Onion,Maharashtra,kg,50,0,37.63,32471.1,True
+2026-12-14,Onion,Maharashtra,kg,51,0,34.89,31533.14,True
+2026-12-21,Onion,Maharashtra,kg,52,0,38.65,31400.55,True
+2024-01-01,Paddy (Ponni),Tamil Nadu,quintal,1,0,36.47,1212.97,True
+2024-01-08,Paddy (Ponni),Tamil Nadu,quintal,2,1,21.47,1559.79,True
+2024-01-15,Paddy (Ponni),Tamil Nadu,quintal,3,1,9.79,1417.26,True
+2024-01-22,Paddy (Ponni),Tamil Nadu,quintal,4,0,37.81,1476.48,True
+2024-01-29,Paddy (Ponni),Tamil Nadu,quintal,5,0,10.2,1296.01,True
+2024-02-05,Paddy (Ponni),Tamil Nadu,quintal,6,0,8.35,1407.46,True
+2024-02-12,Paddy (Ponni),Tamil Nadu,quintal,7,0,7.3,1396.88,True
+2024-02-19,Paddy (Ponni),Tamil Nadu,quintal,8,0,14.55,1501.13,True
+2024-02-26,Paddy (Ponni),Tamil Nadu,quintal,9,0,0.0,1531.31,True
+2024-03-04,Paddy (Ponni),Tamil Nadu,quintal,10,0,29.92,1523.66,True
+2024-03-11,Paddy (Ponni),Tamil Nadu,quintal,11,0,0.95,1521.89,True
+2024-03-18,Paddy (Ponni),Tamil Nadu,quintal,12,0,12.67,1454.39,True
+2024-03-25,Paddy (Ponni),Tamil Nadu,quintal,13,0,8.14,1522.86,True
+2024-04-01,Paddy (Ponni),Tamil Nadu,quintal,14,0,29.77,1532.71,True
+2024-04-08,Paddy (Ponni),Tamil Nadu,quintal,15,0,29.6,1482.92,True
+2024-04-15,Paddy (Ponni),Tamil Nadu,quintal,16,0,19.13,1541.54,True
+2024-04-22,Paddy (Ponni),Tamil Nadu,quintal,17,0,4.63,1520.66,True
+2024-04-29,Paddy (Ponni),Tamil Nadu,quintal,18,0,33.03,1478.41,True
+2024-05-06,Paddy (Ponni),Tamil Nadu,quintal,19,0,1.97,1471.08,True
+2024-05-13,Paddy (Ponni),Tamil Nadu,quintal,20,0,15.58,1429.97,True
+2024-05-20,Paddy (Ponni),Tamil Nadu,quintal,21,0,29.84,1335.91,True
+2024-05-27,Paddy (Ponni),Tamil Nadu,quintal,22,0,16.04,1409.65,True
+2024-06-03,Paddy (Ponni),Tamil Nadu,quintal,23,0,33.91,1229.97,True
+2024-06-10,Paddy (Ponni),Tamil Nadu,quintal,24,0,54.42,1331.05,True
+2024-06-17,Paddy (Ponni),Tamil Nadu,quintal,25,0,41.25,1218.56,True
+2024-06-24,Paddy (Ponni),Tamil Nadu,quintal,26,0,64.6,1261.77,True
+2024-07-01,Paddy (Ponni),Tamil Nadu,quintal,27,0,87.78,1228.4,True
+2024-07-08,Paddy (Ponni),Tamil Nadu,quintal,28,0,68.24,1164.01,True
+2024-07-15,Paddy (Ponni),Tamil Nadu,quintal,29,0,77.52,1166.93,True
+2024-07-22,Paddy (Ponni),Tamil Nadu,quintal,30,0,86.55,1078.47,True
+2024-07-29,Paddy (Ponni),Tamil Nadu,quintal,31,0,69.72,1049.22,True
+2024-08-05,Paddy (Ponni),Tamil Nadu,quintal,32,0,87.41,1115.52,True
+2024-08-12,Paddy (Ponni),Tamil Nadu,quintal,33,0,74.91,997.69,True
+2024-08-19,Paddy (Ponni),Tamil Nadu,quintal,34,0,86.17,984.25,True
+2024-08-26,Paddy (Ponni),Tamil Nadu,quintal,35,0,95.26,869.77,True
+2024-09-02,Paddy (Ponni),Tamil Nadu,quintal,36,0,74.79,926.24,True
+2024-09-09,Paddy (Ponni),Tamil Nadu,quintal,37,0,57.16,907.84,True
+2024-09-16,Paddy (Ponni),Tamil Nadu,quintal,38,0,73.73,939.28,True
+2024-09-23,Paddy (Ponni),Tamil Nadu,quintal,39,0,97.19,936.64,True
+2024-09-30,Paddy (Ponni),Tamil Nadu,quintal,40,0,70.03,949.8,True
+2024-10-07,Paddy (Ponni),Tamil Nadu,quintal,41,0,93.01,914.45,True
+2024-10-14,Paddy (Ponni),Tamil Nadu,quintal,42,0,66.99,1001.41,True
+2024-10-21,Paddy (Ponni),Tamil Nadu,quintal,43,1,72.28,1239.33,True
+2024-10-28,Paddy (Ponni),Tamil Nadu,quintal,44,1,71.36,1263.73,True
+2024-11-04,Paddy (Ponni),Tamil Nadu,quintal,45,1,55.3,1255.1,True
+2024-11-11,Paddy (Ponni),Tamil Nadu,quintal,46,0,61.06,1010.44,True
+2024-11-18,Paddy (Ponni),Tamil Nadu,quintal,47,0,40.42,1133.94,True
+2024-11-25,Paddy (Ponni),Tamil Nadu,quintal,48,0,50.36,1086.82,True
+2024-12-02,Paddy (Ponni),Tamil Nadu,quintal,49,0,48.67,1227.07,True
+2024-12-09,Paddy (Ponni),Tamil Nadu,quintal,50,0,17.63,1139.78,True
+2024-12-16,Paddy (Ponni),Tamil Nadu,quintal,51,0,29.1,1321.56,True
+2024-12-23,Paddy (Ponni),Tamil Nadu,quintal,52,0,38.82,1328.63,True
+2024-12-30,Paddy (Ponni),Tamil Nadu,quintal,1,0,17.13,1278.43,True
+2025-01-06,Paddy (Ponni),Tamil Nadu,quintal,2,1,31.78,1590.78,True
+2025-01-13,Paddy (Ponni),Tamil Nadu,quintal,3,1,28.86,1617.67,True
+2025-01-20,Paddy (Ponni),Tamil Nadu,quintal,4,0,21.81,1455.3,True
+2025-01-27,Paddy (Ponni),Tamil Nadu,quintal,5,0,24.39,1521.32,True
+2025-02-03,Paddy (Ponni),Tamil Nadu,quintal,6,0,0.0,1406.93,True
+2025-02-10,Paddy (Ponni),Tamil Nadu,quintal,7,0,21.6,1600.93,True
+2025-02-17,Paddy (Ponni),Tamil Nadu,quintal,8,0,0.0,1480.28,True
+2025-02-24,Paddy (Ponni),Tamil Nadu,quintal,9,0,7.35,1636.03,True
+2025-03-03,Paddy (Ponni),Tamil Nadu,quintal,10,0,26.86,1633.79,True
+2025-03-10,Paddy (Ponni),Tamil Nadu,quintal,11,0,0.54,1579.43,True
+2025-03-17,Paddy (Ponni),Tamil Nadu,quintal,12,0,5.43,1616.7,True
+2025-03-24,Paddy (Ponni),Tamil Nadu,quintal,13,0,0.0,1733.54,True
+2025-03-31,Paddy (Ponni),Tamil Nadu,quintal,14,0,29.02,1689.2,True
+2025-04-07,Paddy (Ponni),Tamil Nadu,quintal,15,0,0.0,1670.54,True
+2025-04-14,Paddy (Ponni),Tamil Nadu,quintal,16,0,19.76,1641.05,True
+2025-04-21,Paddy (Ponni),Tamil Nadu,quintal,17,0,30.06,1636.24,True
+2025-04-28,Paddy (Ponni),Tamil Nadu,quintal,18,0,27.36,1618.13,True
+2025-05-05,Paddy (Ponni),Tamil Nadu,quintal,19,0,26.37,1479.91,True
+2025-05-12,Paddy (Ponni),Tamil Nadu,quintal,20,0,27.41,1513.3,True
+2025-05-19,Paddy (Ponni),Tamil Nadu,quintal,21,0,15.46,1592.11,True
+2025-05-26,Paddy (Ponni),Tamil Nadu,quintal,22,0,56.18,1545.35,True
+2025-06-02,Paddy (Ponni),Tamil Nadu,quintal,23,0,43.24,1511.5,True
+2025-06-09,Paddy (Ponni),Tamil Nadu,quintal,24,0,45.14,1421.32,True
+2025-06-16,Paddy (Ponni),Tamil Nadu,quintal,25,0,36.7,1394.43,True
+2025-06-23,Paddy (Ponni),Tamil Nadu,quintal,26,0,55.3,1276.07,True
+2025-06-30,Paddy (Ponni),Tamil Nadu,quintal,27,0,58.57,1298.0,True
+2025-07-07,Paddy (Ponni),Tamil Nadu,quintal,28,0,85.16,1308.54,True
+2025-07-14,Paddy (Ponni),Tamil Nadu,quintal,29,0,67.86,1242.47,True
+2025-07-21,Paddy (Ponni),Tamil Nadu,quintal,30,0,72.06,1187.35,True
+2025-07-28,Paddy (Ponni),Tamil Nadu,quintal,31,0,61.95,1158.57,True
+2025-08-04,Paddy (Ponni),Tamil Nadu,quintal,32,0,68.97,1077.19,True
+2025-08-11,Paddy (Ponni),Tamil Nadu,quintal,33,0,86.55,1130.46,True
+2025-08-18,Paddy (Ponni),Tamil Nadu,quintal,34,0,60.96,1083.76,True
+2025-08-25,Paddy (Ponni),Tamil Nadu,quintal,35,0,95.79,1122.3,True
+2025-09-01,Paddy (Ponni),Tamil Nadu,quintal,36,0,97.02,1059.26,True
+2025-09-08,Paddy (Ponni),Tamil Nadu,quintal,37,0,74.86,995.68,True
+2025-09-15,Paddy (Ponni),Tamil Nadu,quintal,38,0,88.84,1060.74,True
+2025-09-22,Paddy (Ponni),Tamil Nadu,quintal,39,0,99.29,1094.8,True
+2025-09-29,Paddy (Ponni),Tamil Nadu,quintal,40,0,80.81,986.41,True
+2025-10-06,Paddy (Ponni),Tamil Nadu,quintal,41,0,76.59,1065.33,True
+2025-10-13,Paddy (Ponni),Tamil Nadu,quintal,42,0,75.49,1040.46,True
+2025-10-20,Paddy (Ponni),Tamil Nadu,quintal,43,1,77.98,1277.66,True
+2025-10-27,Paddy (Ponni),Tamil Nadu,quintal,44,1,63.99,1338.59,True
+2025-11-03,Paddy (Ponni),Tamil Nadu,quintal,45,1,62.9,1360.99,True
+2025-11-10,Paddy (Ponni),Tamil Nadu,quintal,46,0,66.87,1107.71,True
+2025-11-17,Paddy (Ponni),Tamil Nadu,quintal,47,0,53.41,1263.63,True
+2025-11-24,Paddy (Ponni),Tamil Nadu,quintal,48,0,40.63,1127.89,True
+2025-12-01,Paddy (Ponni),Tamil Nadu,quintal,49,0,27.48,1267.92,True
+2025-12-08,Paddy (Ponni),Tamil Nadu,quintal,50,0,45.37,1299.57,True
+2025-12-15,Paddy (Ponni),Tamil Nadu,quintal,51,0,54.75,1216.73,True
+2025-12-22,Paddy (Ponni),Tamil Nadu,quintal,52,0,40.18,1460.35,True
+2025-12-29,Paddy (Ponni),Tamil Nadu,quintal,1,0,17.28,1407.54,True
+2026-01-05,Paddy (Ponni),Tamil Nadu,quintal,2,1,17.38,1638.65,True
+2026-01-12,Paddy (Ponni),Tamil Nadu,quintal,3,1,18.36,1788.79,True
+2026-01-19,Paddy (Ponni),Tamil Nadu,quintal,4,0,40.52,1525.19,True
+2026-01-26,Paddy (Ponni),Tamil Nadu,quintal,5,0,37.92,1577.89,True
+2026-02-02,Paddy (Ponni),Tamil Nadu,quintal,6,0,33.12,1603.92,True
+2026-02-09,Paddy (Ponni),Tamil Nadu,quintal,7,0,11.15,1655.07,True
+2026-02-16,Paddy (Ponni),Tamil Nadu,quintal,8,0,45.75,1704.02,True
+2026-02-23,Paddy (Ponni),Tamil Nadu,quintal,9,0,0.0,1731.46,True
+2026-03-02,Paddy (Ponni),Tamil Nadu,quintal,10,0,0.95,1679.1,True
+2026-03-09,Paddy (Ponni),Tamil Nadu,quintal,11,0,15.9,1717.39,True
+2026-03-16,Paddy (Ponni),Tamil Nadu,quintal,12,0,8.63,1725.34,True
+2026-03-23,Paddy (Ponni),Tamil Nadu,quintal,13,0,10.2,1749.2,True
+2026-03-30,Paddy (Ponni),Tamil Nadu,quintal,14,0,0.0,1760.26,True
+2026-04-06,Paddy (Ponni),Tamil Nadu,quintal,15,0,0.0,1653.87,True
+2026-04-13,Paddy (Ponni),Tamil Nadu,quintal,16,0,11.38,1717.44,True
+2026-04-20,Paddy (Ponni),Tamil Nadu,quintal,17,0,6.74,1739.24,True
+2026-04-27,Paddy (Ponni),Tamil Nadu,quintal,18,0,2.37,1661.62,True
+2026-05-04,Paddy (Ponni),Tamil Nadu,quintal,19,0,15.26,1656.89,True
+2026-05-11,Paddy (Ponni),Tamil Nadu,quintal,20,0,29.76,1585.22,True
+2026-05-18,Paddy (Ponni),Tamil Nadu,quintal,21,0,39.51,1608.0,True
+2026-05-25,Paddy (Ponni),Tamil Nadu,quintal,22,0,12.72,1479.7,True
+2026-06-01,Paddy (Ponni),Tamil Nadu,quintal,23,0,40.03,1529.67,True
+2026-06-08,Paddy (Ponni),Tamil Nadu,quintal,24,0,43.76,1503.84,True
+2026-06-15,Paddy (Ponni),Tamil Nadu,quintal,25,0,52.53,1514.46,True
+2026-06-22,Paddy (Ponni),Tamil Nadu,quintal,26,0,41.24,1375.95,True
+2026-06-29,Paddy (Ponni),Tamil Nadu,quintal,27,0,46.06,1409.3,True
+2026-07-06,Paddy (Ponni),Tamil Nadu,quintal,28,0,78.53,1338.51,True
+2026-07-13,Paddy (Ponni),Tamil Nadu,quintal,29,0,37.7,1242.33,True
+2026-07-20,Paddy (Ponni),Tamil Nadu,quintal,30,0,61.53,1263.92,True
+2026-07-27,Paddy (Ponni),Tamil Nadu,quintal,31,0,70.04,1261.27,True
+2026-08-03,Paddy (Ponni),Tamil Nadu,quintal,32,0,74.18,1281.17,True
+2026-08-10,Paddy (Ponni),Tamil Nadu,quintal,33,0,72.31,1163.89,True
+2026-08-17,Paddy (Ponni),Tamil Nadu,quintal,34,0,88.15,1109.53,True
+2026-08-24,Paddy (Ponni),Tamil Nadu,quintal,35,0,88.51,1169.98,True
+2026-08-31,Paddy (Ponni),Tamil Nadu,quintal,36,0,82.94,1227.23,True
+2026-09-07,Paddy (Ponni),Tamil Nadu,quintal,37,0,77.53,1240.19,True
+2026-09-14,Paddy (Ponni),Tamil Nadu,quintal,38,0,82.0,1074.84,True
+2026-09-21,Paddy (Ponni),Tamil Nadu,quintal,39,0,84.68,1083.94,True
+2026-09-28,Paddy (Ponni),Tamil Nadu,quintal,40,0,73.38,1158.79,True
+2026-10-05,Paddy (Ponni),Tamil Nadu,quintal,41,0,87.09,1118.63,True
+2026-10-12,Paddy (Ponni),Tamil Nadu,quintal,42,0,89.77,1217.36,True
+2026-10-19,Paddy (Ponni),Tamil Nadu,quintal,43,1,92.18,1420.87,True
+2026-10-26,Paddy (Ponni),Tamil Nadu,quintal,44,1,87.89,1326.97,True
+2026-11-02,Paddy (Ponni),Tamil Nadu,quintal,45,1,63.91,1401.26,True
+2026-11-09,Paddy (Ponni),Tamil Nadu,quintal,46,0,65.02,1228.57,True
+2026-11-16,Paddy (Ponni),Tamil Nadu,quintal,47,0,57.19,1378.56,True
+2026-11-23,Paddy (Ponni),Tamil Nadu,quintal,48,0,52.54,1342.95,True
+2026-11-30,Paddy (Ponni),Tamil Nadu,quintal,49,0,47.03,1363.76,True
+2026-12-07,Paddy (Ponni),Tamil Nadu,quintal,50,0,45.07,1420.34,True
+2026-12-14,Paddy (Ponni),Tamil Nadu,quintal,51,0,54.16,1517.7,True
+2026-12-21,Paddy (Ponni),Tamil Nadu,quintal,52,0,39.14,1507.3,True
+2024-01-01,Tomato,Maharashtra,kg,1,0,17.01,22380.71,True
+2024-01-08,Tomato,Maharashtra,kg,2,1,37.69,27664.45,True
+2024-01-15,Tomato,Maharashtra,kg,3,1,24.82,28153.53,True
+2024-01-22,Tomato,Maharashtra,kg,4,0,24.36,24921.22,True
+2024-01-29,Tomato,Maharashtra,kg,5,0,18.53,23977.63,True
+2024-02-05,Tomato,Maharashtra,kg,6,0,16.11,22105.94,True
+2024-02-12,Tomato,Maharashtra,kg,7,0,14.18,21831.74,True
+2024-02-19,Tomato,Maharashtra,kg,8,0,0.0,25755.9,True
+2024-02-26,Tomato,Maharashtra,kg,9,0,11.89,24605.8,True
+2024-03-04,Tomato,Maharashtra,kg,10,0,0.0,27056.14,True
+2024-03-11,Tomato,Maharashtra,kg,11,0,0.0,27993.35,True
+2024-03-18,Tomato,Maharashtra,kg,12,0,5.27,26494.37,True
+2024-03-25,Tomato,Maharashtra,kg,13,0,25.56,26311.3,True
+2024-04-01,Tomato,Maharashtra,kg,14,0,0.0,26104.73,True
+2024-04-08,Tomato,Maharashtra,kg,15,0,9.15,24950.61,True
+2024-04-15,Tomato,Maharashtra,kg,16,0,9.01,25394.93,True
+2024-04-22,Tomato,Maharashtra,kg,17,0,26.15,25923.19,True
+2024-04-29,Tomato,Maharashtra,kg,18,0,15.08,25594.9,True
+2024-05-06,Tomato,Maharashtra,kg,19,0,24.95,25981.14,True
+2024-05-13,Tomato,Maharashtra,kg,20,0,14.41,24230.27,True
+2024-05-20,Tomato,Maharashtra,kg,21,0,44.07,24455.79,True
+2024-05-27,Tomato,Maharashtra,kg,22,0,18.43,24849.5,True
+2024-06-03,Tomato,Maharashtra,kg,23,0,45.74,22726.47,True
+2024-06-10,Tomato,Maharashtra,kg,24,0,47.75,24315.71,True
+2024-06-17,Tomato,Maharashtra,kg,25,0,54.31,23806.18,True
+2024-06-24,Tomato,Maharashtra,kg,26,0,37.72,23116.32,True
+2024-07-01,Tomato,Maharashtra,kg,27,0,55.55,21975.11,True
+2024-07-08,Tomato,Maharashtra,kg,28,0,74.04,23283.36,True
+2024-07-15,Tomato,Maharashtra,kg,29,0,89.26,22733.53,True
+2024-07-22,Tomato,Maharashtra,kg,30,0,70.21,21501.45,True
+2024-07-29,Tomato,Maharashtra,kg,31,0,84.14,20937.99,True
+2024-08-05,Tomato,Maharashtra,kg,32,0,79.49,21228.04,True
+2024-08-12,Tomato,Maharashtra,kg,33,0,79.71,19569.89,True
+2024-08-19,Tomato,Maharashtra,kg,34,0,77.43,20519.5,True
+2024-08-26,Tomato,Maharashtra,kg,35,0,83.87,20056.65,True
+2024-09-02,Tomato,Maharashtra,kg,36,0,92.75,19272.08,True
+2024-09-09,Tomato,Maharashtra,kg,37,0,94.07,19831.8,True
+2024-09-16,Tomato,Maharashtra,kg,38,0,69.89,20717.93,True
+2024-09-23,Tomato,Maharashtra,kg,39,0,77.83,17997.52,True
+2024-09-30,Tomato,Maharashtra,kg,40,0,69.86,18616.19,True
+2024-10-07,Tomato,Maharashtra,kg,41,0,81.04,19389.43,True
+2024-10-14,Tomato,Maharashtra,kg,42,0,73.88,20345.28,True
+2024-10-21,Tomato,Maharashtra,kg,43,1,79.02,24259.39,True
+2024-10-28,Tomato,Maharashtra,kg,44,1,76.44,24793.86,True
+2024-11-04,Tomato,Maharashtra,kg,45,1,42.43,24246.95,True
+2024-11-11,Tomato,Maharashtra,kg,46,0,37.43,20996.87,True
+2024-11-18,Tomato,Maharashtra,kg,47,0,59.13,22279.42,True
+2024-11-25,Tomato,Maharashtra,kg,48,0,68.82,21963.49,True
+2024-12-02,Tomato,Maharashtra,kg,49,0,43.82,22663.44,True
+2024-12-09,Tomato,Maharashtra,kg,50,0,38.66,22706.37,True
+2024-12-16,Tomato,Maharashtra,kg,51,0,52.01,22701.12,True
+2024-12-23,Tomato,Maharashtra,kg,52,0,45.1,24279.11,True
+2024-12-30,Tomato,Maharashtra,kg,1,0,19.36,25031.07,True
+2025-01-06,Tomato,Maharashtra,kg,2,1,34.79,28708.09,True
+2025-01-13,Tomato,Maharashtra,kg,3,1,13.13,28333.4,True
+2025-01-20,Tomato,Maharashtra,kg,4,0,12.02,26058.43,True
+2025-01-27,Tomato,Maharashtra,kg,5,0,3.59,26391.66,True
+2025-02-03,Tomato,Maharashtra,kg,6,0,0.0,26221.29,True
+2025-02-10,Tomato,Maharashtra,kg,7,0,10.9,28910.06,True
+2025-02-17,Tomato,Maharashtra,kg,8,0,0.0,28369.71,True
+2025-02-24,Tomato,Maharashtra,kg,9,0,7.96,27706.56,True
+2025-03-03,Tomato,Maharashtra,kg,10,0,6.71,27957.42,True
+2025-03-10,Tomato,Maharashtra,kg,11,0,3.16,29015.14,True
+2025-03-17,Tomato,Maharashtra,kg,12,0,0.0,28847.66,True
+2025-03-24,Tomato,Maharashtra,kg,13,0,0.0,27858.98,True
+2025-03-31,Tomato,Maharashtra,kg,14,0,0.0,28317.71,True
+2025-04-07,Tomato,Maharashtra,kg,15,0,26.92,27799.51,True
+2025-04-14,Tomato,Maharashtra,kg,16,0,9.72,26783.2,True
+2025-04-21,Tomato,Maharashtra,kg,17,0,12.31,26207.07,True
+2025-04-28,Tomato,Maharashtra,kg,18,0,7.52,27603.91,True
+2025-05-05,Tomato,Maharashtra,kg,19,0,38.11,29626.45,True
+2025-05-12,Tomato,Maharashtra,kg,20,0,19.37,28125.93,True
+2025-05-19,Tomato,Maharashtra,kg,21,0,33.74,26401.55,True
+2025-05-26,Tomato,Maharashtra,kg,22,0,40.62,26229.43,True
+2025-06-02,Tomato,Maharashtra,kg,23,0,41.5,25430.17,True
+2025-06-09,Tomato,Maharashtra,kg,24,0,28.22,24026.01,True
+2025-06-16,Tomato,Maharashtra,kg,25,0,57.66,24722.54,True
+2025-06-23,Tomato,Maharashtra,kg,26,0,47.42,24548.48,True
+2025-06-30,Tomato,Maharashtra,kg,27,0,68.72,24274.68,True
+2025-07-07,Tomato,Maharashtra,kg,28,0,55.72,24776.74,True
+2025-07-14,Tomato,Maharashtra,kg,29,0,86.67,23727.71,True
+2025-07-21,Tomato,Maharashtra,kg,30,0,83.21,23999.98,True
+2025-07-28,Tomato,Maharashtra,kg,31,0,88.5,23087.76,True
+2025-08-04,Tomato,Maharashtra,kg,32,0,85.1,22676.44,True
+2025-08-11,Tomato,Maharashtra,kg,33,0,67.25,22544.3,True
+2025-08-18,Tomato,Maharashtra,kg,34,0,66.13,20978.41,True
+2025-08-25,Tomato,Maharashtra,kg,35,0,99.48,22212.66,True
+2025-09-01,Tomato,Maharashtra,kg,36,0,102.56,21078.86,True
+2025-09-08,Tomato,Maharashtra,kg,37,0,71.17,21002.84,True
+2025-09-15,Tomato,Maharashtra,kg,38,0,85.93,21234.22,True
+2025-09-22,Tomato,Maharashtra,kg,39,0,97.44,20852.08,True
+2025-09-29,Tomato,Maharashtra,kg,40,0,86.63,20360.71,True
+2025-10-06,Tomato,Maharashtra,kg,41,0,85.82,21349.16,True
+2025-10-13,Tomato,Maharashtra,kg,42,0,68.92,21308.41,True
+2025-10-20,Tomato,Maharashtra,kg,43,1,72.73,25459.53,True
+2025-10-27,Tomato,Maharashtra,kg,44,1,92.78,25881.03,True
+2025-11-03,Tomato,Maharashtra,kg,45,1,64.8,24437.9,True
+2025-11-10,Tomato,Maharashtra,kg,46,0,52.86,22449.63,True
+2025-11-17,Tomato,Maharashtra,kg,47,0,50.95,24291.26,True
+2025-11-24,Tomato,Maharashtra,kg,48,0,52.59,24634.88,True
+2025-12-01,Tomato,Maharashtra,kg,49,0,50.56,23985.26,True
+2025-12-08,Tomato,Maharashtra,kg,50,0,43.93,24426.94,True
+2025-12-15,Tomato,Maharashtra,kg,51,0,60.8,22866.7,True
+2025-12-22,Tomato,Maharashtra,kg,52,0,11.41,24921.01,True
+2025-12-29,Tomato,Maharashtra,kg,1,0,30.99,26497.33,True
+2026-01-05,Tomato,Maharashtra,kg,2,1,32.09,29996.26,True
+2026-01-12,Tomato,Maharashtra,kg,3,1,34.51,31712.07,True
+2026-01-19,Tomato,Maharashtra,kg,4,0,20.68,28144.09,True
+2026-01-26,Tomato,Maharashtra,kg,5,0,18.33,27228.54,True
+2026-02-02,Tomato,Maharashtra,kg,6,0,20.45,28214.21,True
+2026-02-09,Tomato,Maharashtra,kg,7,0,9.6,29770.54,True
+2026-02-16,Tomato,Maharashtra,kg,8,0,0.0,27542.78,True
+2026-02-23,Tomato,Maharashtra,kg,9,0,0.0,28741.06,True
+2026-03-02,Tomato,Maharashtra,kg,10,0,2.24,27955.62,True
+2026-03-09,Tomato,Maharashtra,kg,11,0,0.0,28694.04,True
+2026-03-16,Tomato,Maharashtra,kg,12,0,34.78,31152.83,True
+2026-03-23,Tomato,Maharashtra,kg,13,0,1.22,29308.05,True
+2026-03-30,Tomato,Maharashtra,kg,14,0,0.0,27954.14,True
+2026-04-06,Tomato,Maharashtra,kg,15,0,8.18,28705.47,True
+2026-04-13,Tomato,Maharashtra,kg,16,0,11.06,28071.88,True
+2026-04-20,Tomato,Maharashtra,kg,17,0,5.92,29455.52,True
+2026-04-27,Tomato,Maharashtra,kg,18,0,22.87,29487.71,True
+2026-05-04,Tomato,Maharashtra,kg,19,0,6.43,29622.46,True
+2026-05-11,Tomato,Maharashtra,kg,20,0,16.81,29135.78,True
+2026-05-18,Tomato,Maharashtra,kg,21,0,30.69,27039.43,True
+2026-05-25,Tomato,Maharashtra,kg,22,0,31.63,28212.47,True
+2026-06-01,Tomato,Maharashtra,kg,23,0,47.53,27381.43,True
+2026-06-08,Tomato,Maharashtra,kg,24,0,63.38,27987.01,True
+2026-06-15,Tomato,Maharashtra,kg,25,0,46.74,27342.15,True
+2026-06-22,Tomato,Maharashtra,kg,26,0,77.78,27982.23,True
+2026-06-29,Tomato,Maharashtra,kg,27,0,44.45,25016.61,True
+2026-07-06,Tomato,Maharashtra,kg,28,0,81.41,24482.31,True
+2026-07-13,Tomato,Maharashtra,kg,29,0,51.85,24580.65,True
+2026-07-20,Tomato,Maharashtra,kg,30,0,76.57,24532.94,True
+2026-07-27,Tomato,Maharashtra,kg,31,0,67.13,23670.05,True
+2026-08-03,Tomato,Maharashtra,kg,32,0,69.37,23161.17,True
+2026-08-10,Tomato,Maharashtra,kg,33,0,107.8,23905.47,True
+2026-08-17,Tomato,Maharashtra,kg,34,0,93.04,22963.27,True
+2026-08-24,Tomato,Maharashtra,kg,35,0,81.61,22561.34,True
+2026-08-31,Tomato,Maharashtra,kg,36,0,52.89,21821.29,True
+2026-09-07,Tomato,Maharashtra,kg,37,0,63.27,20950.61,True
+2026-09-14,Tomato,Maharashtra,kg,38,0,70.36,24046.67,True
+2026-09-21,Tomato,Maharashtra,kg,39,0,83.3,24021.7,True
+2026-09-28,Tomato,Maharashtra,kg,40,0,87.33,23635.36,True
+2026-10-05,Tomato,Maharashtra,kg,41,0,69.61,23523.5,True
+2026-10-12,Tomato,Maharashtra,kg,42,0,86.66,22724.49,True
+2026-10-19,Tomato,Maharashtra,kg,43,1,81.65,27911.51,True
+2026-10-26,Tomato,Maharashtra,kg,44,1,64.93,26695.63,True
+2026-11-02,Tomato,Maharashtra,kg,45,1,53.51,28075.78,True
+2026-11-09,Tomato,Maharashtra,kg,46,0,67.51,23699.71,True
+2026-11-16,Tomato,Maharashtra,kg,47,0,59.5,25293.43,True
+2026-11-23,Tomato,Maharashtra,kg,48,0,61.99,26582.71,True
+2026-11-30,Tomato,Maharashtra,kg,49,0,65.15,24787.36,True
+2026-12-07,Tomato,Maharashtra,kg,50,0,65.2,25672.34,True
+2026-12-14,Tomato,Maharashtra,kg,51,0,52.72,26683.79,True
+2026-12-21,Tomato,Maharashtra,kg,52,0,30.48,25524.23,True
+2024-01-01,Onion,Punjab,kg,1,0,28.76,13428.09,True
+2024-01-08,Onion,Punjab,kg,2,1,38.02,17988.69,True
+2024-01-15,Onion,Punjab,kg,3,1,12.71,17617.62,True
+2024-01-22,Onion,Punjab,kg,4,0,9.77,14872.86,True
+2024-01-29,Onion,Punjab,kg,5,0,24.35,15482.58,True
+2024-02-05,Onion,Punjab,kg,6,0,32.96,15492.76,True
+2024-02-12,Onion,Punjab,kg,7,0,21.57,16051.83,True
+2024-02-19,Onion,Punjab,kg,8,0,17.15,15954.05,True
+2024-02-26,Onion,Punjab,kg,9,0,5.57,16316.96,True
+2024-03-04,Onion,Punjab,kg,10,0,0.0,16897.31,True
+2024-03-11,Onion,Punjab,kg,11,0,12.8,16969.75,True
+2024-03-18,Onion,Punjab,kg,12,0,23.74,17524.41,True
+2024-03-25,Onion,Punjab,kg,13,0,1.66,16960.91,True
+2024-04-01,Onion,Punjab,kg,14,0,0.12,16767.85,True
+2024-04-08,Onion,Punjab,kg,15,0,2.38,17628.59,True
+2024-04-15,Onion,Punjab,kg,16,0,16.45,16530.44,True
+2024-04-22,Onion,Punjab,kg,17,0,29.38,15334.1,True
+2024-04-29,Onion,Punjab,kg,18,0,0.0,16860.13,True
+2024-05-06,Onion,Punjab,kg,19,0,23.0,16389.53,True
+2024-05-13,Onion,Punjab,kg,20,0,10.49,16043.8,True
+2024-05-20,Onion,Punjab,kg,21,0,54.86,16301.71,True
+2024-05-27,Onion,Punjab,kg,22,0,37.46,15356.94,True
+2024-06-03,Onion,Punjab,kg,23,0,35.44,14156.16,True
+2024-06-10,Onion,Punjab,kg,24,0,48.09,15554.76,True
+2024-06-17,Onion,Punjab,kg,25,0,30.91,14434.95,True
+2024-06-24,Onion,Punjab,kg,26,0,40.68,13984.4,True
+2024-07-01,Onion,Punjab,kg,27,0,59.83,13077.39,True
+2024-07-08,Onion,Punjab,kg,28,0,70.96,14390.87,True
+2024-07-15,Onion,Punjab,kg,29,0,64.71,12312.29,True
+2024-07-22,Onion,Punjab,kg,30,0,59.57,14137.62,True
+2024-07-29,Onion,Punjab,kg,31,0,41.6,13015.23,True
+2024-08-05,Onion,Punjab,kg,32,0,63.76,13443.75,True
+2024-08-12,Onion,Punjab,kg,33,0,72.32,13026.94,True
+2024-08-19,Onion,Punjab,kg,34,0,89.19,13663.83,True
+2024-08-26,Onion,Punjab,kg,35,0,81.4,12710.94,True
+2024-09-02,Onion,Punjab,kg,36,0,66.89,13064.09,True
+2024-09-09,Onion,Punjab,kg,37,0,75.87,12014.62,True
+2024-09-16,Onion,Punjab,kg,38,0,84.44,11420.01,True
+2024-09-23,Onion,Punjab,kg,39,0,86.58,12839.78,True
+2024-09-30,Onion,Punjab,kg,40,0,85.92,11447.45,True
+2024-10-07,Onion,Punjab,kg,41,0,78.93,12828.18,True
+2024-10-14,Onion,Punjab,kg,42,0,55.38,11921.59,True
+2024-10-21,Onion,Punjab,kg,43,1,85.46,15339.61,True
+2024-10-28,Onion,Punjab,kg,44,1,76.47,16406.86,True
+2024-11-04,Onion,Punjab,kg,45,1,73.35,15941.14,True
+2024-11-11,Onion,Punjab,kg,46,0,96.12,13167.46,True
+2024-11-18,Onion,Punjab,kg,47,0,49.61,13785.4,True
+2024-11-25,Onion,Punjab,kg,48,0,59.84,13530.23,True
+2024-12-02,Onion,Punjab,kg,49,0,37.43,15415.0,True
+2024-12-09,Onion,Punjab,kg,50,0,48.92,14020.63,True
+2024-12-16,Onion,Punjab,kg,51,0,51.17,14687.54,True
+2024-12-23,Onion,Punjab,kg,52,0,32.39,15385.87,True
+2024-12-30,Onion,Punjab,kg,1,0,15.31,15590.81,True
+2025-01-06,Onion,Punjab,kg,2,1,49.37,18492.35,True
+2025-01-13,Onion,Punjab,kg,3,1,17.76,18256.53,True
+2025-01-20,Onion,Punjab,kg,4,0,13.55,16174.59,True
+2025-01-27,Onion,Punjab,kg,5,0,10.53,17109.3,True
+2025-02-03,Onion,Punjab,kg,6,0,0.0,17337.53,True
+2025-02-10,Onion,Punjab,kg,7,0,5.03,17300.37,True
+2025-02-17,Onion,Punjab,kg,8,0,0.0,18040.49,True
+2025-02-24,Onion,Punjab,kg,9,0,21.11,18011.01,True
+2025-03-03,Onion,Punjab,kg,10,0,0.0,18082.85,True
+2025-03-10,Onion,Punjab,kg,11,0,9.86,16830.4,True
+2025-03-17,Onion,Punjab,kg,12,0,5.0,18008.91,True
+2025-03-24,Onion,Punjab,kg,13,0,12.84,17943.27,True
+2025-03-31,Onion,Punjab,kg,14,0,11.09,18671.99,True
+2025-04-07,Onion,Punjab,kg,15,0,24.29,16207.8,True
+2025-04-14,Onion,Punjab,kg,16,0,8.27,17652.34,True
+2025-04-21,Onion,Punjab,kg,17,0,0.0,17694.38,True
+2025-04-28,Onion,Punjab,kg,18,0,33.46,16897.98,True
+2025-05-05,Onion,Punjab,kg,19,0,26.31,16828.42,True
+2025-05-12,Onion,Punjab,kg,20,0,18.35,17976.15,True
+2025-05-19,Onion,Punjab,kg,21,0,24.31,17191.0,True
+2025-05-26,Onion,Punjab,kg,22,0,12.97,17737.71,True
+2025-06-02,Onion,Punjab,kg,23,0,47.41,16338.31,True
+2025-06-09,Onion,Punjab,kg,24,0,51.91,15383.79,True
+2025-06-16,Onion,Punjab,kg,25,0,64.01,15715.91,True
+2025-06-23,Onion,Punjab,kg,26,0,52.12,15341.67,True
+2025-06-30,Onion,Punjab,kg,27,0,52.22,15725.67,True
+2025-07-07,Onion,Punjab,kg,28,0,66.66,15425.69,True
+2025-07-14,Onion,Punjab,kg,29,0,67.62,15080.88,True
+2025-07-21,Onion,Punjab,kg,30,0,66.5,15787.84,True
+2025-07-28,Onion,Punjab,kg,31,0,56.13,15007.96,True
+2025-08-04,Onion,Punjab,kg,32,0,94.33,13607.98,True
+2025-08-11,Onion,Punjab,kg,33,0,107.17,14450.2,True
+2025-08-18,Onion,Punjab,kg,34,0,94.05,13743.23,True
+2025-08-25,Onion,Punjab,kg,35,0,81.23,13475.09,True
+2025-09-01,Onion,Punjab,kg,36,0,89.39,14274.12,True
+2025-09-08,Onion,Punjab,kg,37,0,87.18,12910.24,True
+2025-09-15,Onion,Punjab,kg,38,0,94.6,13903.07,True
+2025-09-22,Onion,Punjab,kg,39,0,91.69,13807.48,True
+2025-09-29,Onion,Punjab,kg,40,0,79.15,12908.99,True
+2025-10-06,Onion,Punjab,kg,41,0,70.0,12588.79,True
+2025-10-13,Onion,Punjab,kg,42,0,80.76,13568.73,True
+2025-10-20,Onion,Punjab,kg,43,1,69.66,14625.21,True
+2025-10-27,Onion,Punjab,kg,44,1,56.56,17085.21,True
+2025-11-03,Onion,Punjab,kg,45,1,59.75,16866.65,True
+2025-11-10,Onion,Punjab,kg,46,0,46.9,15184.87,True
+2025-11-17,Onion,Punjab,kg,47,0,57.46,14800.26,True
+2025-11-24,Onion,Punjab,kg,48,0,82.48,15766.4,True
+2025-12-01,Onion,Punjab,kg,49,0,46.14,14881.28,True
+2025-12-08,Onion,Punjab,kg,50,0,41.09,15808.25,True
+2025-12-15,Onion,Punjab,kg,51,0,38.92,15619.32,True
+2025-12-22,Onion,Punjab,kg,52,0,53.03,16099.04,True
+2025-12-29,Onion,Punjab,kg,1,0,58.41,16536.16,True
+2026-01-05,Onion,Punjab,kg,2,1,47.83,19523.39,True
+2026-01-12,Onion,Punjab,kg,3,1,33.83,19226.73,True
+2026-01-19,Onion,Punjab,kg,4,0,8.23,17666.24,True
+2026-01-26,Onion,Punjab,kg,5,0,26.92,17710.71,True
+2026-02-02,Onion,Punjab,kg,6,0,0.0,17185.06,True
+2026-02-09,Onion,Punjab,kg,7,0,0.0,17191.41,True
+2026-02-16,Onion,Punjab,kg,8,0,8.91,19018.48,True
+2026-02-23,Onion,Punjab,kg,9,0,6.0,17299.81,True
+2026-03-02,Onion,Punjab,kg,10,0,3.0,18619.37,True
+2026-03-09,Onion,Punjab,kg,11,0,30.15,18005.36,True
+2026-03-16,Onion,Punjab,kg,12,0,0.6,19852.05,True
+2026-03-23,Onion,Punjab,kg,13,0,11.56,19251.46,True
+2026-03-30,Onion,Punjab,kg,14,0,8.97,19123.54,True
+2026-04-06,Onion,Punjab,kg,15,0,18.91,18452.04,True
+2026-04-13,Onion,Punjab,kg,16,0,22.62,18067.66,True
+2026-04-20,Onion,Punjab,kg,17,0,19.0,18833.74,True
+2026-04-27,Onion,Punjab,kg,18,0,11.08,18585.76,True
+2026-05-04,Onion,Punjab,kg,19,0,14.81,17833.12,True
+2026-05-11,Onion,Punjab,kg,20,0,22.17,17622.57,True
+2026-05-18,Onion,Punjab,kg,21,0,34.69,17380.11,True
+2026-05-25,Onion,Punjab,kg,22,0,43.97,17125.18,True
+2026-06-01,Onion,Punjab,kg,23,0,33.38,17182.73,True
+2026-06-08,Onion,Punjab,kg,24,0,60.9,17450.25,True
+2026-06-15,Onion,Punjab,kg,25,0,47.28,17268.62,True
+2026-06-22,Onion,Punjab,kg,26,0,29.29,16684.85,True
+2026-06-29,Onion,Punjab,kg,27,0,83.15,16502.77,True
+2026-07-06,Onion,Punjab,kg,28,0,64.4,16459.66,True
+2026-07-13,Onion,Punjab,kg,29,0,78.47,14766.91,True
+2026-07-20,Onion,Punjab,kg,30,0,51.34,15748.96,True
+2026-07-27,Onion,Punjab,kg,31,0,66.36,16128.57,True
+2026-08-03,Onion,Punjab,kg,32,0,74.14,14093.86,True
+2026-08-10,Onion,Punjab,kg,33,0,65.2,13444.9,True
+2026-08-17,Onion,Punjab,kg,34,0,79.59,14714.05,True
+2026-08-24,Onion,Punjab,kg,35,0,78.74,15288.53,True
+2026-08-31,Onion,Punjab,kg,36,0,99.09,14486.04,True
+2026-09-07,Onion,Punjab,kg,37,0,59.38,14858.32,True
+2026-09-14,Onion,Punjab,kg,38,0,91.37,14652.49,True
+2026-09-21,Onion,Punjab,kg,39,0,95.62,13829.7,True
+2026-09-28,Onion,Punjab,kg,40,0,106.51,13983.95,True
+2026-10-05,Onion,Punjab,kg,41,0,89.41,13651.73,True
+2026-10-12,Onion,Punjab,kg,42,0,66.76,15556.63,True
+2026-10-19,Onion,Punjab,kg,43,1,71.81,17842.72,True
+2026-10-26,Onion,Punjab,kg,44,1,74.37,17490.76,True
+2026-11-02,Onion,Punjab,kg,45,1,84.09,17624.19,True
+2026-11-09,Onion,Punjab,kg,46,0,42.22,15021.38,True
+2026-11-16,Onion,Punjab,kg,47,0,65.8,15951.32,True
+2026-11-23,Onion,Punjab,kg,48,0,35.77,15603.56,True
+2026-11-30,Onion,Punjab,kg,49,0,42.84,16100.82,True
+2026-12-07,Onion,Punjab,kg,50,0,28.49,16262.82,True
+2026-12-14,Onion,Punjab,kg,51,0,31.44,17364.72,True
+2026-12-21,Onion,Punjab,kg,52,0,45.14,17173.35,True

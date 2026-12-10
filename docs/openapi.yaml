@@ -1,0 +1,7409 @@
+openapi: 3.0.3
+info:
+  title: CropHive API
+  version: 1.0.0
+  description: Farm-to-Buyer Agricultural Marketplace API (SIH26033)
+paths:
+  /api/v1/aggregations/:
+    get:
+      operationId: v1_aggregations_list
+      description: Bulk order aggregation combining compatible farmer produce.
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedAggregationList'
+          description: ''
+    post:
+      operationId: v1_aggregations_create
+      description: Bulk order aggregation combining compatible farmer produce.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Aggregation'
+          description: ''
+  /api/v1/aggregations/{id}/:
+    get:
+      operationId: v1_aggregations_retrieve
+      description: Bulk order aggregation combining compatible farmer produce.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this aggregation.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Aggregation'
+          description: ''
+    put:
+      operationId: v1_aggregations_update
+      description: Bulk order aggregation combining compatible farmer produce.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this aggregation.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Aggregation'
+          description: ''
+    patch:
+      operationId: v1_aggregations_partial_update
+      description: Bulk order aggregation combining compatible farmer produce.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this aggregation.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedAggregation'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedAggregation'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedAggregation'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Aggregation'
+          description: ''
+    delete:
+      operationId: v1_aggregations_destroy
+      description: Bulk order aggregation combining compatible farmer produce.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this aggregation.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/aggregations/{id}/approve/:
+    post:
+      operationId: v1_aggregations_approve_create
+      description: Bulk order aggregation combining compatible farmer produce.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this aggregation.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Aggregation'
+          description: ''
+  /api/v1/aggregations/{id}/contribute/:
+    post:
+      operationId: v1_aggregations_contribute_create
+      description: Bulk order aggregation combining compatible farmer produce.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this aggregation.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Aggregation'
+          description: ''
+  /api/v1/aggregations/{id}/fulfill/:
+    post:
+      operationId: v1_aggregations_fulfill_create
+      description: Bulk order aggregation combining compatible farmer produce.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this aggregation.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Aggregation'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Aggregation'
+          description: ''
+  /api/v1/auth/me/:
+    get:
+      operationId: v1_auth_me_retrieve
+      description: Retrieve or update the authenticated user's own account details.
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+          description: ''
+    put:
+      operationId: v1_auth_me_update
+      description: Retrieve or update the authenticated user's own account details.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/User'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/User'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/User'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+          description: ''
+    patch:
+      operationId: v1_auth_me_partial_update
+      description: Retrieve or update the authenticated user's own account details.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedUser'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedUser'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedUser'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/User'
+          description: ''
+  /api/v1/auth/register/:
+    post:
+      operationId: v1_auth_register_create
+      description: Public registration for Farmer, FPO Manager, Buyer, and Transporter
+        roles.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Register'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Register'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Register'
+        required: true
+      security:
+      - {}
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Register'
+          description: ''
+  /api/v1/auth/token/:
+    post:
+      operationId: v1_auth_token_create
+      description: |-
+        Takes a set of user credentials and returns an access and refresh JSON web
+        token pair to prove the authentication of those credentials.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TokenObtainPair'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/TokenObtainPair'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/TokenObtainPair'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TokenObtainPair'
+          description: ''
+  /api/v1/auth/token/refresh/:
+    post:
+      operationId: v1_auth_token_refresh_create
+      description: |-
+        Takes a refresh type JSON web token and returns an access type JSON web
+        token if the refresh token is valid.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TokenRefresh'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/TokenRefresh'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/TokenRefresh'
+        required: true
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TokenRefresh'
+          description: ''
+  /api/v1/buyers/:
+    get:
+      operationId: v1_buyers_list
+      description: Buyer profile management scoped to owner or Admin.
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedBuyerProfileList'
+          description: ''
+    post:
+      operationId: v1_buyers_create
+      description: Buyer profile management scoped to owner or Admin.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/BuyerProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/BuyerProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/BuyerProfile'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BuyerProfile'
+          description: ''
+  /api/v1/buyers/{id}/:
+    get:
+      operationId: v1_buyers_retrieve
+      description: Buyer profile management scoped to owner or Admin.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BuyerProfile'
+          description: ''
+    put:
+      operationId: v1_buyers_update
+      description: Buyer profile management scoped to owner or Admin.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/BuyerProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/BuyerProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/BuyerProfile'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BuyerProfile'
+          description: ''
+    patch:
+      operationId: v1_buyers_partial_update
+      description: Buyer profile management scoped to owner or Admin.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedBuyerProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedBuyerProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedBuyerProfile'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/BuyerProfile'
+          description: ''
+    delete:
+      operationId: v1_buyers_destroy
+      description: Buyer profile management scoped to owner or Admin.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/credit-applications/:
+    get:
+      operationId: v1_credit_applications_list
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedCreditApplicationList'
+          description: ''
+    post:
+      operationId: v1_credit_applications_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreditApplication'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CreditApplication'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CreditApplication'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CreditApplication'
+          description: ''
+  /api/v1/credit-applications/{id}/:
+    get:
+      operationId: v1_credit_applications_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CreditApplication'
+          description: ''
+    put:
+      operationId: v1_credit_applications_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreditApplication'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CreditApplication'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CreditApplication'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CreditApplication'
+          description: ''
+    patch:
+      operationId: v1_credit_applications_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedCreditApplication'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedCreditApplication'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedCreditApplication'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CreditApplication'
+          description: ''
+    delete:
+      operationId: v1_credit_applications_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/credit-applications/{id}/submit/:
+    post:
+      operationId: v1_credit_applications_submit_create
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreditApplication'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CreditApplication'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CreditApplication'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CreditApplication'
+          description: ''
+  /api/v1/crop-categories/:
+    get:
+      operationId: v1_crop_categories_list
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedCropCategoryList'
+          description: ''
+    post:
+      operationId: v1_crop_categories_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CropCategory'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CropCategory'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CropCategory'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CropCategory'
+          description: ''
+  /api/v1/crop-categories/{id}/:
+    get:
+      operationId: v1_crop_categories_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop category.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CropCategory'
+          description: ''
+    put:
+      operationId: v1_crop_categories_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop category.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CropCategory'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CropCategory'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CropCategory'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CropCategory'
+          description: ''
+    patch:
+      operationId: v1_crop_categories_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop category.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedCropCategory'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedCropCategory'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedCropCategory'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CropCategory'
+          description: ''
+    delete:
+      operationId: v1_crop_categories_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop category.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/crops/:
+    get:
+      operationId: v1_crops_list
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedCropList'
+          description: ''
+    post:
+      operationId: v1_crops_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Crop'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Crop'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Crop'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Crop'
+          description: ''
+  /api/v1/crops/{id}/:
+    get:
+      operationId: v1_crops_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Crop'
+          description: ''
+    put:
+      operationId: v1_crops_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Crop'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Crop'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Crop'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Crop'
+          description: ''
+    patch:
+      operationId: v1_crops_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedCrop'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedCrop'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedCrop'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Crop'
+          description: ''
+    delete:
+      operationId: v1_crops_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/disputes/:
+    get:
+      operationId: v1_disputes_list
+      description: Dispute creation and admin-only resolution with audit logs.
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedDisputeList'
+          description: ''
+    post:
+      operationId: v1_disputes_create
+      description: Dispute creation and admin-only resolution with audit logs.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Dispute'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Dispute'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Dispute'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Dispute'
+          description: ''
+  /api/v1/disputes/{id}/:
+    get:
+      operationId: v1_disputes_retrieve
+      description: Dispute creation and admin-only resolution with audit logs.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Dispute'
+          description: ''
+    put:
+      operationId: v1_disputes_update
+      description: Dispute creation and admin-only resolution with audit logs.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Dispute'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Dispute'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Dispute'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Dispute'
+          description: ''
+    patch:
+      operationId: v1_disputes_partial_update
+      description: Dispute creation and admin-only resolution with audit logs.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedDispute'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedDispute'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedDispute'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Dispute'
+          description: ''
+    delete:
+      operationId: v1_disputes_destroy
+      description: Dispute creation and admin-only resolution with audit logs.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/disputes/{id}/resolve/:
+    post:
+      operationId: v1_disputes_resolve_create
+      description: Dispute creation and admin-only resolution with audit logs.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Dispute'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Dispute'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Dispute'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Dispute'
+          description: ''
+  /api/v1/farmers/:
+    get:
+      operationId: v1_farmers_list
+      description: |-
+        Farmer profiles with strict object-level scoping:
+        - Farmers see/edit only their own profile.
+        - FPO managers see only farmers who have a membership in their managed FPOs.
+        - Admins see all.
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedFarmerProfileList'
+          description: ''
+    post:
+      operationId: v1_farmers_create
+      description: |-
+        Farmer profiles with strict object-level scoping:
+        - Farmers see/edit only their own profile.
+        - FPO managers see only farmers who have a membership in their managed FPOs.
+        - Admins see all.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FarmerProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/FarmerProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/FarmerProfile'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FarmerProfile'
+          description: ''
+  /api/v1/farmers/{id}/:
+    get:
+      operationId: v1_farmers_retrieve
+      description: |-
+        Farmer profiles with strict object-level scoping:
+        - Farmers see/edit only their own profile.
+        - FPO managers see only farmers who have a membership in their managed FPOs.
+        - Admins see all.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FarmerProfile'
+          description: ''
+    put:
+      operationId: v1_farmers_update
+      description: |-
+        Farmer profiles with strict object-level scoping:
+        - Farmers see/edit only their own profile.
+        - FPO managers see only farmers who have a membership in their managed FPOs.
+        - Admins see all.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FarmerProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/FarmerProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/FarmerProfile'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FarmerProfile'
+          description: ''
+    patch:
+      operationId: v1_farmers_partial_update
+      description: |-
+        Farmer profiles with strict object-level scoping:
+        - Farmers see/edit only their own profile.
+        - FPO managers see only farmers who have a membership in their managed FPOs.
+        - Admins see all.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedFarmerProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedFarmerProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedFarmerProfile'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FarmerProfile'
+          description: ''
+    delete:
+      operationId: v1_farmers_destroy
+      description: |-
+        Farmer profiles with strict object-level scoping:
+        - Farmers see/edit only their own profile.
+        - FPO managers see only farmers who have a membership in their managed FPOs.
+        - Admins see all.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/forecasts/:
+    get:
+      operationId: v1_forecasts_list
+      description: Serve 2-4 week regional crop demand forecasts and model evaluation
+        metrics.
+      parameters:
+      - in: query
+        name: crop_name
+        schema:
+          type: string
+      - in: query
+        name: horizon_weeks
+        schema:
+          type: integer
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      - in: query
+        name: state
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedForecastList'
+          description: ''
+  /api/v1/forecasts/{id}/:
+    get:
+      operationId: v1_forecasts_retrieve
+      description: Serve 2-4 week regional crop demand forecasts and model evaluation
+        metrics.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this forecast.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Forecast'
+          description: ''
+  /api/v1/forecasts/models/:
+    get:
+      operationId: v1_forecasts_models_retrieve
+      description: Serve 2-4 week regional crop demand forecasts and model evaluation
+        metrics.
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Forecast'
+          description: ''
+  /api/v1/forecasts/refresh/:
+    post:
+      operationId: v1_forecasts_refresh_create
+      description: Serve 2-4 week regional crop demand forecasts and model evaluation
+        metrics.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Forecast'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Forecast'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Forecast'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Forecast'
+          description: ''
+  /api/v1/fpo-memberships/:
+    get:
+      operationId: v1_fpo_memberships_list
+      description: Farmer-to-FPO membership requests and FPO verification.
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedFpoMembershipList'
+          description: ''
+    post:
+      operationId: v1_fpo_memberships_create
+      description: Farmer-to-FPO membership requests and FPO verification.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FpoMembership'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/FpoMembership'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/FpoMembership'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FpoMembership'
+          description: ''
+  /api/v1/fpo-memberships/{id}/:
+    get:
+      operationId: v1_fpo_memberships_retrieve
+      description: Farmer-to-FPO membership requests and FPO verification.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FpoMembership'
+          description: ''
+    put:
+      operationId: v1_fpo_memberships_update
+      description: Farmer-to-FPO membership requests and FPO verification.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FpoMembership'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/FpoMembership'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/FpoMembership'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FpoMembership'
+          description: ''
+    patch:
+      operationId: v1_fpo_memberships_partial_update
+      description: Farmer-to-FPO membership requests and FPO verification.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedFpoMembership'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedFpoMembership'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedFpoMembership'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FpoMembership'
+          description: ''
+    delete:
+      operationId: v1_fpo_memberships_destroy
+      description: Farmer-to-FPO membership requests and FPO verification.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/fpo-memberships/{id}/verify/:
+    post:
+      operationId: v1_fpo_memberships_verify_create
+      description: Farmer-to-FPO membership requests and FPO verification.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FpoMembership'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/FpoMembership'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/FpoMembership'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FpoMembership'
+          description: ''
+  /api/v1/fpos/:
+    get:
+      operationId: v1_fpos_list
+      description: FPO directory and management. Creation restricted to FPO Managers
+        and Admins.
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedFPOList'
+          description: ''
+    post:
+      operationId: v1_fpos_create
+      description: FPO directory and management. Creation restricted to FPO Managers
+        and Admins.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FPO'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/FPO'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/FPO'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FPO'
+          description: ''
+  /api/v1/fpos/{id}/:
+    get:
+      operationId: v1_fpos_retrieve
+      description: FPO directory and management. Creation restricted to FPO Managers
+        and Admins.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this FPO.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FPO'
+          description: ''
+    put:
+      operationId: v1_fpos_update
+      description: FPO directory and management. Creation restricted to FPO Managers
+        and Admins.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this FPO.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FPO'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/FPO'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/FPO'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FPO'
+          description: ''
+    patch:
+      operationId: v1_fpos_partial_update
+      description: FPO directory and management. Creation restricted to FPO Managers
+        and Admins.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this FPO.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedFPO'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedFPO'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedFPO'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/FPO'
+          description: ''
+    delete:
+      operationId: v1_fpos_destroy
+      description: FPO directory and management. Creation restricted to FPO Managers
+        and Admins.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this FPO.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/health/:
+    get:
+      operationId: v1_health_retrieve
+      description: Verify API and database connectivity.
+      summary: Health check
+      tags:
+      - v1
+      security:
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: {}
+          description: ''
+  /api/v1/listings/:
+    get:
+      operationId: v1_listings_list
+      description: |-
+        Marketplace listings & farmer listing management.
+        - Buyers/Anonymous see only ACTIVE and PARTIALLY_SOLD listings.
+        - Farmers see their own listings (any status) + active marketplace listings.
+        - FPO managers see listings of farmers in their FPOs + active listings.
+        - Admins see all.
+      parameters:
+      - in: query
+        name: available_before
+        schema:
+          type: string
+          format: date
+      - in: query
+        name: category
+        schema:
+          type: number
+      - in: query
+        name: crop
+        schema:
+          type: number
+      - in: query
+        name: district
+        schema:
+          type: string
+      - in: query
+        name: max_price
+        schema:
+          type: number
+      - in: query
+        name: min_price
+        schema:
+          type: number
+      - in: query
+        name: min_quantity
+        schema:
+          type: number
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - in: query
+        name: quality_grade
+        schema:
+          type: string
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      - in: query
+        name: state
+        schema:
+          type: string
+      - in: query
+        name: status
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedCropListingList'
+          description: ''
+    post:
+      operationId: v1_listings_create
+      description: |-
+        Marketplace listings & farmer listing management.
+        - Buyers/Anonymous see only ACTIVE and PARTIALLY_SOLD listings.
+        - Farmers see their own listings (any status) + active marketplace listings.
+        - FPO managers see listings of farmers in their FPOs + active listings.
+        - Admins see all.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CropListing'
+          description: ''
+  /api/v1/listings/{id}/:
+    get:
+      operationId: v1_listings_retrieve
+      description: |-
+        Marketplace listings & farmer listing management.
+        - Buyers/Anonymous see only ACTIVE and PARTIALLY_SOLD listings.
+        - Farmers see their own listings (any status) + active marketplace listings.
+        - FPO managers see listings of farmers in their FPOs + active listings.
+        - Admins see all.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop listing.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CropListing'
+          description: ''
+    put:
+      operationId: v1_listings_update
+      description: |-
+        Marketplace listings & farmer listing management.
+        - Buyers/Anonymous see only ACTIVE and PARTIALLY_SOLD listings.
+        - Farmers see their own listings (any status) + active marketplace listings.
+        - FPO managers see listings of farmers in their FPOs + active listings.
+        - Admins see all.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop listing.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CropListing'
+          description: ''
+    patch:
+      operationId: v1_listings_partial_update
+      description: |-
+        Marketplace listings & farmer listing management.
+        - Buyers/Anonymous see only ACTIVE and PARTIALLY_SOLD listings.
+        - Farmers see their own listings (any status) + active marketplace listings.
+        - FPO managers see listings of farmers in their FPOs + active listings.
+        - Admins see all.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop listing.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedCropListing'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedCropListing'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedCropListing'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CropListing'
+          description: ''
+    delete:
+      operationId: v1_listings_destroy
+      description: |-
+        Marketplace listings & farmer listing management.
+        - Buyers/Anonymous see only ACTIVE and PARTIALLY_SOLD listings.
+        - Farmers see their own listings (any status) + active marketplace listings.
+        - FPO managers see listings of farmers in their FPOs + active listings.
+        - Admins see all.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop listing.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/listings/{id}/cancel/:
+    post:
+      operationId: v1_listings_cancel_create
+      description: |-
+        Marketplace listings & farmer listing management.
+        - Buyers/Anonymous see only ACTIVE and PARTIALLY_SOLD listings.
+        - Farmers see their own listings (any status) + active marketplace listings.
+        - FPO managers see listings of farmers in their FPOs + active listings.
+        - Admins see all.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop listing.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CropListing'
+          description: ''
+  /api/v1/listings/{id}/images/:
+    post:
+      operationId: v1_listings_images_create
+      description: |-
+        Marketplace listings & farmer listing management.
+        - Buyers/Anonymous see only ACTIVE and PARTIALLY_SOLD listings.
+        - Farmers see their own listings (any status) + active marketplace listings.
+        - FPO managers see listings of farmers in their FPOs + active listings.
+        - Admins see all.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop listing.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CropListing'
+          description: ''
+  /api/v1/listings/{id}/submit/:
+    post:
+      operationId: v1_listings_submit_create
+      description: |-
+        Marketplace listings & farmer listing management.
+        - Buyers/Anonymous see only ACTIVE and PARTIALLY_SOLD listings.
+        - Farmers see their own listings (any status) + active marketplace listings.
+        - FPO managers see listings of farmers in their FPOs + active listings.
+        - Admins see all.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this crop listing.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/CropListing'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/CropListing'
+          description: ''
+  /api/v1/notifications/:
+    get:
+      operationId: v1_notifications_list
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedNotificationList'
+          description: ''
+  /api/v1/notifications/{id}/:
+    get:
+      operationId: v1_notifications_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Notification'
+          description: ''
+    patch:
+      operationId: v1_notifications_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedNotification'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedNotification'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedNotification'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Notification'
+          description: ''
+  /api/v1/orders/:
+    get:
+      operationId: v1_orders_list
+      description: Order placement with atomic inventory reservation and lifecycle
+        transitions.
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedOrderList'
+          description: ''
+    post:
+      operationId: v1_orders_create
+      description: Order placement with atomic inventory reservation and lifecycle
+        transitions.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Order'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Order'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Order'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Order'
+          description: ''
+  /api/v1/orders/{id}/:
+    get:
+      operationId: v1_orders_retrieve
+      description: Order placement with atomic inventory reservation and lifecycle
+        transitions.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Order'
+          description: ''
+  /api/v1/orders/{id}/transition/:
+    post:
+      operationId: v1_orders_transition_create
+      description: Order placement with atomic inventory reservation and lifecycle
+        transitions.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Order'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Order'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Order'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Order'
+          description: ''
+  /api/v1/payments/:
+    get:
+      operationId: v1_payments_list
+      description: |-
+        Simulated payment & settlement workflow.
+        Settlement is strictly gated on OrderStatus.DELIVERED.
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedPaymentList'
+          description: ''
+    post:
+      operationId: v1_payments_create
+      description: |-
+        Simulated payment & settlement workflow.
+        Settlement is strictly gated on OrderStatus.DELIVERED.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Payment'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Payment'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Payment'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Payment'
+          description: ''
+  /api/v1/payments/{id}/:
+    get:
+      operationId: v1_payments_retrieve
+      description: |-
+        Simulated payment & settlement workflow.
+        Settlement is strictly gated on OrderStatus.DELIVERED.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Payment'
+          description: ''
+  /api/v1/payments/{id}/refund/:
+    post:
+      operationId: v1_payments_refund_create
+      description: |-
+        Simulated payment & settlement workflow.
+        Settlement is strictly gated on OrderStatus.DELIVERED.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Payment'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Payment'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Payment'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Payment'
+          description: ''
+  /api/v1/payments/{id}/settle/:
+    post:
+      operationId: v1_payments_settle_create
+      description: |-
+        Simulated payment & settlement workflow.
+        Settlement is strictly gated on OrderStatus.DELIVERED.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Payment'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Payment'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Payment'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Payment'
+          description: ''
+  /api/v1/price-references/:
+    get:
+      operationId: v1_price_references_list
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedPriceReferenceList'
+          description: ''
+    post:
+      operationId: v1_price_references_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PriceReference'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PriceReference'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PriceReference'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PriceReference'
+          description: ''
+  /api/v1/price-references/{id}/:
+    get:
+      operationId: v1_price_references_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this price reference.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PriceReference'
+          description: ''
+    put:
+      operationId: v1_price_references_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this price reference.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PriceReference'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PriceReference'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PriceReference'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PriceReference'
+          description: ''
+    patch:
+      operationId: v1_price_references_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this price reference.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedPriceReference'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedPriceReference'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedPriceReference'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PriceReference'
+          description: ''
+    delete:
+      operationId: v1_price_references_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this price reference.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/pricing/recommend/:
+    post:
+      operationId: v1_pricing_recommend_create
+      description: Calculate and return a transparent, source-tagged price recommendation.
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          description: No response body
+  /api/v1/quality-checklists/:
+    get:
+      operationId: v1_quality_checklists_list
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedQualityChecklistList'
+          description: ''
+    post:
+      operationId: v1_quality_checklists_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/QualityChecklist'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/QualityChecklist'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/QualityChecklist'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QualityChecklist'
+          description: ''
+  /api/v1/quality-checklists/{id}/:
+    get:
+      operationId: v1_quality_checklists_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this quality checklist.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QualityChecklist'
+          description: ''
+    put:
+      operationId: v1_quality_checklists_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this quality checklist.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/QualityChecklist'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/QualityChecklist'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/QualityChecklist'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QualityChecklist'
+          description: ''
+    patch:
+      operationId: v1_quality_checklists_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this quality checklist.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedQualityChecklist'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedQualityChecklist'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedQualityChecklist'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QualityChecklist'
+          description: ''
+    delete:
+      operationId: v1_quality_checklists_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this quality checklist.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/quality-verifications/:
+    get:
+      operationId: v1_quality_verifications_list
+      description: |-
+        FPO Managers verify listings belonging to farmers in their managed FPOs.
+        Admins can verify any listing.
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedQualityVerificationList'
+          description: ''
+    post:
+      operationId: v1_quality_verifications_create
+      description: |-
+        FPO Managers verify listings belonging to farmers in their managed FPOs.
+        Admins can verify any listing.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/QualityVerification'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/QualityVerification'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/QualityVerification'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QualityVerification'
+          description: ''
+  /api/v1/quality-verifications/{id}/:
+    get:
+      operationId: v1_quality_verifications_retrieve
+      description: |-
+        FPO Managers verify listings belonging to farmers in their managed FPOs.
+        Admins can verify any listing.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QualityVerification'
+          description: ''
+    put:
+      operationId: v1_quality_verifications_update
+      description: |-
+        FPO Managers verify listings belonging to farmers in their managed FPOs.
+        Admins can verify any listing.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/QualityVerification'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/QualityVerification'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/QualityVerification'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QualityVerification'
+          description: ''
+    patch:
+      operationId: v1_quality_verifications_partial_update
+      description: |-
+        FPO Managers verify listings belonging to farmers in their managed FPOs.
+        Admins can verify any listing.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedQualityVerification'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedQualityVerification'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedQualityVerification'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QualityVerification'
+          description: ''
+    delete:
+      operationId: v1_quality_verifications_destroy
+      description: |-
+        FPO Managers verify listings belonging to farmers in their managed FPOs.
+        Admins can verify any listing.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/quality-verifications/{id}/evidence/:
+    post:
+      operationId: v1_quality_verifications_evidence_create
+      description: |-
+        FPO Managers verify listings belonging to farmers in their managed FPOs.
+        Admins can verify any listing.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/QualityVerification'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/QualityVerification'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/QualityVerification'
+          description: ''
+  /api/v1/ratings/:
+    get:
+      operationId: v1_ratings_list
+      description: 'Transaction-gated ratings: only completed orders may be rated.'
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedRatingList'
+          description: ''
+    post:
+      operationId: v1_ratings_create
+      description: 'Transaction-gated ratings: only completed orders may be rated.'
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Rating'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Rating'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Rating'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Rating'
+          description: ''
+  /api/v1/ratings/{id}/:
+    get:
+      operationId: v1_ratings_retrieve
+      description: 'Transaction-gated ratings: only completed orders may be rated.'
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this rating.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Rating'
+          description: ''
+  /api/v1/shipments/:
+    get:
+      operationId: v1_shipments_list
+      description: Shared truckload planning, capacitated routing, and delivery confirmation.
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedShipmentList'
+          description: ''
+    post:
+      operationId: v1_shipments_create
+      description: Shared truckload planning, capacitated routing, and delivery confirmation.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Shipment'
+          description: ''
+  /api/v1/shipments/{id}/:
+    get:
+      operationId: v1_shipments_retrieve
+      description: Shared truckload planning, capacitated routing, and delivery confirmation.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Shipment'
+          description: ''
+    put:
+      operationId: v1_shipments_update
+      description: Shared truckload planning, capacitated routing, and delivery confirmation.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Shipment'
+          description: ''
+    patch:
+      operationId: v1_shipments_partial_update
+      description: Shared truckload planning, capacitated routing, and delivery confirmation.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedShipment'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedShipment'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedShipment'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Shipment'
+          description: ''
+    delete:
+      operationId: v1_shipments_destroy
+      description: Shared truckload planning, capacitated routing, and delivery confirmation.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/shipments/{id}/accept/:
+    post:
+      operationId: v1_shipments_accept_create
+      description: Shared truckload planning, capacitated routing, and delivery confirmation.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Shipment'
+          description: ''
+  /api/v1/shipments/{id}/confirm-delivery/:
+    post:
+      operationId: v1_shipments_confirm_delivery_create
+      description: Shared truckload planning, capacitated routing, and delivery confirmation.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Shipment'
+          description: ''
+  /api/v1/shipments/{id}/update-status/:
+    post:
+      operationId: v1_shipments_update_status_create
+      description: Shared truckload planning, capacitated routing, and delivery confirmation.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Shipment'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Shipment'
+          description: ''
+  /api/v1/storage-facilities/:
+    get:
+      operationId: v1_storage_facilities_list
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedStorageFacilityList'
+          description: ''
+    post:
+      operationId: v1_storage_facilities_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/StorageFacility'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/StorageFacility'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/StorageFacility'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StorageFacility'
+          description: ''
+  /api/v1/storage-facilities/{id}/:
+    get:
+      operationId: v1_storage_facilities_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this storage facility.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      - {}
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StorageFacility'
+          description: ''
+    put:
+      operationId: v1_storage_facilities_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this storage facility.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/StorageFacility'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/StorageFacility'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/StorageFacility'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StorageFacility'
+          description: ''
+    patch:
+      operationId: v1_storage_facilities_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this storage facility.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedStorageFacility'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedStorageFacility'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedStorageFacility'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StorageFacility'
+          description: ''
+    delete:
+      operationId: v1_storage_facilities_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this storage facility.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/storage-reservations/:
+    get:
+      operationId: v1_storage_reservations_list
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedStorageReservationList'
+          description: ''
+    post:
+      operationId: v1_storage_reservations_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/StorageReservation'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/StorageReservation'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/StorageReservation'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StorageReservation'
+          description: ''
+  /api/v1/storage-reservations/{id}/:
+    get:
+      operationId: v1_storage_reservations_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StorageReservation'
+          description: ''
+    put:
+      operationId: v1_storage_reservations_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/StorageReservation'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/StorageReservation'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/StorageReservation'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StorageReservation'
+          description: ''
+    patch:
+      operationId: v1_storage_reservations_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedStorageReservation'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedStorageReservation'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedStorageReservation'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/StorageReservation'
+          description: ''
+    delete:
+      operationId: v1_storage_reservations_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/transporters/:
+    get:
+      operationId: v1_transporters_list
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedTransporterProfileList'
+          description: ''
+    post:
+      operationId: v1_transporters_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TransporterProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/TransporterProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/TransporterProfile'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TransporterProfile'
+          description: ''
+  /api/v1/transporters/{id}/:
+    get:
+      operationId: v1_transporters_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TransporterProfile'
+          description: ''
+    put:
+      operationId: v1_transporters_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TransporterProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/TransporterProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/TransporterProfile'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TransporterProfile'
+          description: ''
+    patch:
+      operationId: v1_transporters_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedTransporterProfile'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedTransporterProfile'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedTransporterProfile'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TransporterProfile'
+          description: ''
+    delete:
+      operationId: v1_transporters_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/users/:
+    get:
+      operationId: v1_users_list
+      description: Admin-only user & role management with audit logging.
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedAdminUserManageList'
+          description: ''
+    post:
+      operationId: v1_users_create
+      description: Admin-only user & role management with audit logging.
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AdminUserManage'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/AdminUserManage'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/AdminUserManage'
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AdminUserManage'
+          description: ''
+  /api/v1/users/{id}/:
+    get:
+      operationId: v1_users_retrieve
+      description: Admin-only user & role management with audit logging.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this user.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AdminUserManage'
+          description: ''
+    put:
+      operationId: v1_users_update
+      description: Admin-only user & role management with audit logging.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this user.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AdminUserManage'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/AdminUserManage'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/AdminUserManage'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AdminUserManage'
+          description: ''
+    patch:
+      operationId: v1_users_partial_update
+      description: Admin-only user & role management with audit logging.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this user.
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedAdminUserManage'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedAdminUserManage'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedAdminUserManage'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/AdminUserManage'
+          description: ''
+    delete:
+      operationId: v1_users_destroy
+      description: Admin-only user & role management with audit logging.
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: integer
+        description: A unique integer value identifying this user.
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+  /api/v1/vehicles/:
+    get:
+      operationId: v1_vehicles_list
+      parameters:
+      - name: ordering
+        required: false
+        in: query
+        description: Which field to use when ordering the results.
+        schema:
+          type: string
+      - name: page
+        required: false
+        in: query
+        description: A page number within the paginated result set.
+        schema:
+          type: integer
+      - name: search
+        required: false
+        in: query
+        description: A search term.
+        schema:
+          type: string
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PaginatedVehicleList'
+          description: ''
+    post:
+      operationId: v1_vehicles_create
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Vehicle'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Vehicle'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Vehicle'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '201':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Vehicle'
+          description: ''
+  /api/v1/vehicles/{id}/:
+    get:
+      operationId: v1_vehicles_retrieve
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Vehicle'
+          description: ''
+    put:
+      operationId: v1_vehicles_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Vehicle'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/Vehicle'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Vehicle'
+        required: true
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Vehicle'
+          description: ''
+    patch:
+      operationId: v1_vehicles_partial_update
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PatchedVehicle'
+          application/x-www-form-urlencoded:
+            schema:
+              $ref: '#/components/schemas/PatchedVehicle'
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/PatchedVehicle'
+      security:
+      - jwtAuth: []
+      responses:
+        '200':
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Vehicle'
+          description: ''
+    delete:
+      operationId: v1_vehicles_destroy
+      parameters:
+      - in: path
+        name: id
+        schema:
+          type: string
+        required: true
+      tags:
+      - v1
+      security:
+      - jwtAuth: []
+      responses:
+        '204':
+          description: No response body
+components:
+  schemas:
+    AdminUserManage:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          readOnly: true
+          description: Required. 150 characters or fewer. Letters, digits and @/./+/-/_
+            only.
+        email:
+          title: Email address
+          oneOf:
+          - type: string
+            format: email
+            maxLength: 254
+          - type: string
+            maxLength: 0
+        first_name:
+          type: string
+          maxLength: 150
+        last_name:
+          type: string
+          maxLength: 150
+        phone:
+          type: string
+          nullable: true
+          maxLength: 20
+        role:
+          $ref: '#/components/schemas/Role00eEnum'
+        preferred_language:
+          $ref: '#/components/schemas/PreferredLanguageEnum'
+        is_verified:
+          type: boolean
+        is_active:
+          type: boolean
+          title: Active
+          description: Designates whether this user should be treated as active. Unselect
+            this instead of deleting accounts.
+        date_joined:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - date_joined
+      - id
+      - username
+    Aggregation:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        title:
+          type: string
+          maxLength: 150
+        fpo:
+          type: integer
+          nullable: true
+        fpo_name:
+          type: string
+          readOnly: true
+        buyer:
+          type: integer
+          nullable: true
+        crop:
+          type: integer
+        crop_name:
+          type: string
+          readOnly: true
+        quality_grade:
+          $ref: '#/components/schemas/QualityGradeEnum'
+        unit:
+          $ref: '#/components/schemas/UnitEnum'
+        target_quantity:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        combined_quantity:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        destination_district:
+          type: string
+          maxLength: 100
+        destination_state:
+          type: string
+          maxLength: 100
+        delivery_window_end:
+          type: string
+          format: date
+        status:
+          allOf:
+          - $ref: '#/components/schemas/AggregationStatusEnum'
+          readOnly: true
+        contributions:
+          type: array
+          items:
+            $ref: '#/components/schemas/AggregationContribution'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - combined_quantity
+      - contributions
+      - created_at
+      - crop
+      - crop_name
+      - delivery_window_end
+      - destination_district
+      - destination_state
+      - fpo_name
+      - id
+      - status
+      - target_quantity
+      - title
+    AggregationContribution:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        aggregation:
+          type: integer
+          readOnly: true
+        listing:
+          type: integer
+        farmer:
+          type: integer
+          readOnly: true
+        farmer_username:
+          type: string
+          readOnly: true
+        listing_price:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+          readOnly: true
+        quantity_contributed:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - aggregation
+      - created_at
+      - farmer
+      - farmer_username
+      - id
+      - listing
+      - listing_price
+      - quantity_contributed
+    AggregationStatusEnum:
+      enum:
+      - OPEN
+      - READY_FOR_REVIEW
+      - APPROVED
+      - FULFILLED
+      - CANCELLED
+      type: string
+      description: |-
+        * `OPEN` - Open for Contributions
+        * `READY_FOR_REVIEW` - Ready for FPO Review
+        * `APPROVED` - Approved
+        * `FULFILLED` - Fulfilled into Bulk Order
+        * `CANCELLED` - Cancelled
+    BuyerProfile:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        user:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          readOnly: true
+        buyer_type:
+          $ref: '#/components/schemas/BuyerTypeEnum'
+        organization_name:
+          type: string
+          maxLength: 150
+        gstin:
+          type: string
+          maxLength: 20
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        delivery_address:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - delivery_address
+      - district
+      - id
+      - state
+      - user
+      - username
+    BuyerTypeEnum:
+      enum:
+      - CONSUMER
+      - RETAILER
+      - HORECA
+      - INSTITUTIONAL
+      type: string
+      description: |-
+        * `CONSUMER` - Individual Consumer
+        * `RETAILER` - Retailer
+        * `HORECA` - Restaurant / HORECA
+        * `INSTITUTIONAL` - Institutional Purchaser
+    CreditApplication:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        farmer:
+          type: integer
+          readOnly: true
+        farmer_username:
+          type: string
+          readOnly: true
+        requested_amount:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        purpose:
+          type: string
+          maxLength: 200
+        provider_name:
+          type: string
+          readOnly: true
+        status:
+          allOf:
+          - $ref: '#/components/schemas/CreditApplicationStatusEnum'
+          readOnly: true
+        provider_reference:
+          type: string
+          readOnly: true
+        is_simulated:
+          type: boolean
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - farmer
+      - farmer_username
+      - id
+      - is_simulated
+      - provider_name
+      - provider_reference
+      - purpose
+      - requested_amount
+      - status
+    CreditApplicationStatusEnum:
+      enum:
+      - DRAFT
+      - SUBMITTED
+      - UNDER_REVIEW
+      - APPROVED
+      - REJECTED
+      - DISBURSED
+      type: string
+      description: |-
+        * `DRAFT` - Draft
+        * `SUBMITTED` - Submitted
+        * `UNDER_REVIEW` - Under Review
+        * `APPROVED` - Approved
+        * `REJECTED` - Rejected
+        * `DISBURSED` - Disbursed
+    Crop:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        category:
+          type: integer
+        category_name:
+          type: string
+          readOnly: true
+        name:
+          type: string
+          maxLength: 100
+        default_unit:
+          $ref: '#/components/schemas/DefaultUnitEnum'
+        has_msp:
+          type: boolean
+      required:
+      - category
+      - category_name
+      - id
+      - name
+    CropCategory:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        name:
+          type: string
+          maxLength: 80
+        slug:
+          type: string
+          maxLength: 80
+          pattern: ^[-a-zA-Z0-9_]+$
+        description:
+          type: string
+      required:
+      - id
+      - name
+      - slug
+    CropListing:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        farmer:
+          type: integer
+          readOnly: true
+        farmer_username:
+          type: string
+          readOnly: true
+        farmer_verified:
+          type: string
+          readOnly: true
+        crop:
+          type: integer
+        crop_name:
+          type: string
+          readOnly: true
+        category_name:
+          type: string
+          readOnly: true
+        variety:
+          type: string
+          maxLength: 100
+        quantity_total:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        quantity_available:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        unit:
+          $ref: '#/components/schemas/UnitEnum'
+        expected_price_per_unit:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        recommended_price_per_unit:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+          readOnly: true
+          nullable: true
+        harvest_date:
+          type: string
+          format: date
+        available_from:
+          type: string
+          format: date
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        latitude:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,3}(?:\.\d{0,6})?$
+          nullable: true
+        longitude:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,3}(?:\.\d{0,6})?$
+          nullable: true
+        quality_grade:
+          $ref: '#/components/schemas/QualityGradeEnum'
+        status:
+          allOf:
+          - $ref: '#/components/schemas/CropListingStatusEnum'
+          readOnly: true
+        description:
+          type: string
+        images:
+          type: array
+          items:
+            $ref: '#/components/schemas/ListingImage'
+          readOnly: true
+        distance_km:
+          type: string
+          readOnly: true
+        reference_price:
+          type: string
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - available_from
+      - category_name
+      - created_at
+      - crop
+      - crop_name
+      - distance_km
+      - district
+      - expected_price_per_unit
+      - farmer
+      - farmer_username
+      - farmer_verified
+      - harvest_date
+      - id
+      - images
+      - quantity_available
+      - quantity_total
+      - recommended_price_per_unit
+      - reference_price
+      - state
+      - status
+    CropListingStatusEnum:
+      enum:
+      - DRAFT
+      - PENDING_VERIFICATION
+      - ACTIVE
+      - PARTIALLY_SOLD
+      - SOLD
+      - EXPIRED
+      - CANCELLED
+      type: string
+      description: |-
+        * `DRAFT` - Draft
+        * `PENDING_VERIFICATION` - Pending Verification
+        * `ACTIVE` - Active
+        * `PARTIALLY_SOLD` - Partially Sold
+        * `SOLD` - Sold
+        * `EXPIRED` - Expired
+        * `CANCELLED` - Cancelled
+    DefaultUnitEnum:
+      enum:
+      - kg
+      - quintal
+      - ton
+      type: string
+      description: |-
+        * `kg` - Kilogram (kg)
+        * `quintal` - Quintal (100 kg)
+        * `ton` - Metric Ton (1000 kg)
+    DeliveryConfirmation:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        shipment:
+          type: integer
+          readOnly: true
+        confirmed_by:
+          type: integer
+          readOnly: true
+        confirmed_by_username:
+          type: string
+          readOnly: true
+        receiver_name:
+          type: string
+          maxLength: 120
+        delivered_at:
+          type: string
+          format: date-time
+        notes:
+          type: string
+      required:
+      - confirmed_by
+      - confirmed_by_username
+      - delivered_at
+      - id
+      - receiver_name
+      - shipment
+    Dispute:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        order:
+          type: integer
+        order_number:
+          type: string
+          readOnly: true
+        raised_by:
+          type: integer
+          readOnly: true
+        raised_by_username:
+          type: string
+          readOnly: true
+        reason:
+          type: string
+        status:
+          allOf:
+          - $ref: '#/components/schemas/DisputeStatusEnum'
+          readOnly: true
+        resolution_notes:
+          type: string
+          readOnly: true
+        resolved_by:
+          type: integer
+          readOnly: true
+          nullable: true
+        resolved_at:
+          type: string
+          format: date-time
+          readOnly: true
+          nullable: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - id
+      - order
+      - order_number
+      - raised_by
+      - raised_by_username
+      - reason
+      - resolution_notes
+      - resolved_at
+      - resolved_by
+      - status
+    DisputeStatusEnum:
+      enum:
+      - OPEN
+      - UNDER_REVIEW
+      - RESOLVED
+      - REJECTED
+      type: string
+      description: |-
+        * `OPEN` - Open
+        * `UNDER_REVIEW` - Under Review
+        * `RESOLVED` - Resolved
+        * `REJECTED` - Rejected
+    FPO:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        name:
+          type: string
+          maxLength: 150
+        registration_number:
+          type: string
+          maxLength: 80
+        manager:
+          type: integer
+          readOnly: true
+        manager_username:
+          type: string
+          readOnly: true
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        contact_phone:
+          type: string
+          maxLength: 20
+        is_verified:
+          type: boolean
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - contact_phone
+      - created_at
+      - district
+      - id
+      - is_verified
+      - manager
+      - manager_username
+      - name
+      - registration_number
+      - state
+    FarmerProfile:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        user:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          readOnly: true
+        village:
+          type: string
+          maxLength: 120
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        pincode:
+          type: string
+          maxLength: 10
+        farm_size_acres:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,6}(?:\.\d{0,2})?$
+        location_consent:
+          type: boolean
+        latitude:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,3}(?:\.\d{0,6})?$
+          nullable: true
+        longitude:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,3}(?:\.\d{0,6})?$
+          nullable: true
+        verification_status:
+          allOf:
+          - $ref: '#/components/schemas/VerificationStatusEnum'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - district
+      - id
+      - state
+      - user
+      - username
+      - verification_status
+      - village
+    Forecast:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        model_version:
+          type: string
+          readOnly: true
+        crop_name:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        unit:
+          type: string
+          maxLength: 20
+        target_week:
+          type: string
+          format: date
+        horizon_weeks:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        predicted_demand:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,12}(?:\.\d{0,2})?$
+        lower_bound:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,12}(?:\.\d{0,2})?$
+        upper_bound:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,12}(?:\.\d{0,2})?$
+        is_synthetic_demo:
+          type: boolean
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - crop_name
+      - horizon_weeks
+      - id
+      - lower_bound
+      - model_version
+      - predicted_demand
+      - state
+      - target_week
+      - unit
+      - upper_bound
+    FpoMembership:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        farmer:
+          type: integer
+          readOnly: true
+        farmer_username:
+          type: string
+          readOnly: true
+        fpo:
+          type: integer
+        fpo_name:
+          type: string
+          readOnly: true
+        status:
+          allOf:
+          - $ref: '#/components/schemas/StatusAf7Enum'
+          readOnly: true
+        verified_by:
+          type: integer
+          readOnly: true
+          nullable: true
+        verified_at:
+          type: string
+          format: date-time
+          readOnly: true
+          nullable: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - farmer
+      - farmer_username
+      - fpo
+      - fpo_name
+      - id
+      - status
+      - verified_at
+      - verified_by
+    ListingImage:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        listing:
+          type: integer
+          readOnly: true
+        image:
+          type: string
+          format: uri
+        caption:
+          type: string
+          maxLength: 150
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - id
+      - image
+      - listing
+    Notification:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        title:
+          type: string
+          readOnly: true
+        message:
+          type: string
+          readOnly: true
+        is_read:
+          type: boolean
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - id
+      - message
+      - title
+    Order:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        order_number:
+          type: string
+          maxLength: 32
+        buyer:
+          type: integer
+        buyer_username:
+          type: string
+          readOnly: true
+        status:
+          $ref: '#/components/schemas/OrderStatusEnum'
+        total_amount:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,12}(?:\.\d{0,2})?$
+        delivery_address:
+          type: string
+        delivery_district:
+          type: string
+          maxLength: 100
+        delivery_state:
+          type: string
+          maxLength: 100
+        idempotency_key:
+          type: string
+          nullable: true
+          maxLength: 64
+        items:
+          type: array
+          items:
+            $ref: '#/components/schemas/OrderItem'
+          readOnly: true
+        events:
+          type: array
+          items:
+            $ref: '#/components/schemas/OrderEvent'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - buyer
+      - buyer_username
+      - created_at
+      - delivery_address
+      - delivery_district
+      - delivery_state
+      - events
+      - id
+      - items
+    OrderEvent:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        actor_username:
+          type: string
+          readOnly: true
+        from_status:
+          type: string
+          maxLength: 25
+        to_status:
+          type: string
+          maxLength: 25
+        notes:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - actor_username
+      - created_at
+      - id
+      - to_status
+    OrderItem:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        listing:
+          type: integer
+        crop_name:
+          type: string
+          readOnly: true
+        unit:
+          type: string
+          readOnly: true
+        farmer:
+          type: integer
+        farmer_username:
+          type: string
+          readOnly: true
+        quantity:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        unit_price:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        line_total:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,12}(?:\.\d{0,2})?$
+      required:
+      - crop_name
+      - farmer
+      - farmer_username
+      - id
+      - line_total
+      - listing
+      - quantity
+      - unit
+      - unit_price
+    OrderStatusEnum:
+      enum:
+      - CREATED
+      - CONFIRMED
+      - QUALITY_CHECK
+      - AGGREGATION_PENDING
+      - LOGISTICS_ASSIGNED
+      - PICKED_UP
+      - IN_TRANSIT
+      - DELIVERED
+      - PAYMENT_SETTLED
+      - CANCELLED
+      - REJECTED
+      - DISPUTED
+      type: string
+      description: |-
+        * `CREATED` - Created
+        * `CONFIRMED` - Confirmed
+        * `QUALITY_CHECK` - Quality Check
+        * `AGGREGATION_PENDING` - Aggregation Pending
+        * `LOGISTICS_ASSIGNED` - Logistics Assigned
+        * `PICKED_UP` - Picked Up
+        * `IN_TRANSIT` - In Transit
+        * `DELIVERED` - Delivered
+        * `PAYMENT_SETTLED` - Payment Settled
+        * `CANCELLED` - Cancelled
+        * `REJECTED` - Rejected
+        * `DISPUTED` - Disputed
+    OutcomeEnum:
+      enum:
+      - PENDING
+      - VERIFIED
+      - REJECTED
+      - NEEDS_REVIEW
+      type: string
+      description: |-
+        * `PENDING` - Pending
+        * `VERIFIED` - Verified
+        * `REJECTED` - Rejected
+        * `NEEDS_REVIEW` - Needs Review
+    PaginatedAdminUserManageList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/AdminUserManage'
+    PaginatedAggregationList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Aggregation'
+    PaginatedBuyerProfileList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/BuyerProfile'
+    PaginatedCreditApplicationList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/CreditApplication'
+    PaginatedCropCategoryList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/CropCategory'
+    PaginatedCropList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Crop'
+    PaginatedCropListingList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/CropListing'
+    PaginatedDisputeList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Dispute'
+    PaginatedFPOList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/FPO'
+    PaginatedFarmerProfileList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/FarmerProfile'
+    PaginatedForecastList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Forecast'
+    PaginatedFpoMembershipList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/FpoMembership'
+    PaginatedNotificationList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Notification'
+    PaginatedOrderList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Order'
+    PaginatedPaymentList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Payment'
+    PaginatedPriceReferenceList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/PriceReference'
+    PaginatedQualityChecklistList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/QualityChecklist'
+    PaginatedQualityVerificationList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/QualityVerification'
+    PaginatedRatingList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Rating'
+    PaginatedShipmentList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Shipment'
+    PaginatedStorageFacilityList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/StorageFacility'
+    PaginatedStorageReservationList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/StorageReservation'
+    PaginatedTransporterProfileList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/TransporterProfile'
+    PaginatedVehicleList:
+      type: object
+      required:
+      - count
+      - results
+      properties:
+        count:
+          type: integer
+          example: 123
+        next:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=4
+        previous:
+          type: string
+          nullable: true
+          format: uri
+          example: http://api.example.org/accounts/?page=2
+        results:
+          type: array
+          items:
+            $ref: '#/components/schemas/Vehicle'
+    PatchedAdminUserManage:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          readOnly: true
+          description: Required. 150 characters or fewer. Letters, digits and @/./+/-/_
+            only.
+        email:
+          title: Email address
+          oneOf:
+          - type: string
+            format: email
+            maxLength: 254
+          - type: string
+            maxLength: 0
+        first_name:
+          type: string
+          maxLength: 150
+        last_name:
+          type: string
+          maxLength: 150
+        phone:
+          type: string
+          nullable: true
+          maxLength: 20
+        role:
+          $ref: '#/components/schemas/Role00eEnum'
+        preferred_language:
+          $ref: '#/components/schemas/PreferredLanguageEnum'
+        is_verified:
+          type: boolean
+        is_active:
+          type: boolean
+          title: Active
+          description: Designates whether this user should be treated as active. Unselect
+            this instead of deleting accounts.
+        date_joined:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedAggregation:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        title:
+          type: string
+          maxLength: 150
+        fpo:
+          type: integer
+          nullable: true
+        fpo_name:
+          type: string
+          readOnly: true
+        buyer:
+          type: integer
+          nullable: true
+        crop:
+          type: integer
+        crop_name:
+          type: string
+          readOnly: true
+        quality_grade:
+          $ref: '#/components/schemas/QualityGradeEnum'
+        unit:
+          $ref: '#/components/schemas/UnitEnum'
+        target_quantity:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        combined_quantity:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        destination_district:
+          type: string
+          maxLength: 100
+        destination_state:
+          type: string
+          maxLength: 100
+        delivery_window_end:
+          type: string
+          format: date
+        status:
+          allOf:
+          - $ref: '#/components/schemas/AggregationStatusEnum'
+          readOnly: true
+        contributions:
+          type: array
+          items:
+            $ref: '#/components/schemas/AggregationContribution'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedBuyerProfile:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        user:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          readOnly: true
+        buyer_type:
+          $ref: '#/components/schemas/BuyerTypeEnum'
+        organization_name:
+          type: string
+          maxLength: 150
+        gstin:
+          type: string
+          maxLength: 20
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        delivery_address:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedCreditApplication:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        farmer:
+          type: integer
+          readOnly: true
+        farmer_username:
+          type: string
+          readOnly: true
+        requested_amount:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        purpose:
+          type: string
+          maxLength: 200
+        provider_name:
+          type: string
+          readOnly: true
+        status:
+          allOf:
+          - $ref: '#/components/schemas/CreditApplicationStatusEnum'
+          readOnly: true
+        provider_reference:
+          type: string
+          readOnly: true
+        is_simulated:
+          type: boolean
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedCrop:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        category:
+          type: integer
+        category_name:
+          type: string
+          readOnly: true
+        name:
+          type: string
+          maxLength: 100
+        default_unit:
+          $ref: '#/components/schemas/DefaultUnitEnum'
+        has_msp:
+          type: boolean
+    PatchedCropCategory:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        name:
+          type: string
+          maxLength: 80
+        slug:
+          type: string
+          maxLength: 80
+          pattern: ^[-a-zA-Z0-9_]+$
+        description:
+          type: string
+    PatchedCropListing:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        farmer:
+          type: integer
+          readOnly: true
+        farmer_username:
+          type: string
+          readOnly: true
+        farmer_verified:
+          type: string
+          readOnly: true
+        crop:
+          type: integer
+        crop_name:
+          type: string
+          readOnly: true
+        category_name:
+          type: string
+          readOnly: true
+        variety:
+          type: string
+          maxLength: 100
+        quantity_total:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        quantity_available:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+          readOnly: true
+        unit:
+          $ref: '#/components/schemas/UnitEnum'
+        expected_price_per_unit:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        recommended_price_per_unit:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+          readOnly: true
+          nullable: true
+        harvest_date:
+          type: string
+          format: date
+        available_from:
+          type: string
+          format: date
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        latitude:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,3}(?:\.\d{0,6})?$
+          nullable: true
+        longitude:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,3}(?:\.\d{0,6})?$
+          nullable: true
+        quality_grade:
+          $ref: '#/components/schemas/QualityGradeEnum'
+        status:
+          allOf:
+          - $ref: '#/components/schemas/CropListingStatusEnum'
+          readOnly: true
+        description:
+          type: string
+        images:
+          type: array
+          items:
+            $ref: '#/components/schemas/ListingImage'
+          readOnly: true
+        distance_km:
+          type: string
+          readOnly: true
+        reference_price:
+          type: string
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedDispute:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        order:
+          type: integer
+        order_number:
+          type: string
+          readOnly: true
+        raised_by:
+          type: integer
+          readOnly: true
+        raised_by_username:
+          type: string
+          readOnly: true
+        reason:
+          type: string
+        status:
+          allOf:
+          - $ref: '#/components/schemas/DisputeStatusEnum'
+          readOnly: true
+        resolution_notes:
+          type: string
+          readOnly: true
+        resolved_by:
+          type: integer
+          readOnly: true
+          nullable: true
+        resolved_at:
+          type: string
+          format: date-time
+          readOnly: true
+          nullable: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedFPO:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        name:
+          type: string
+          maxLength: 150
+        registration_number:
+          type: string
+          maxLength: 80
+        manager:
+          type: integer
+          readOnly: true
+        manager_username:
+          type: string
+          readOnly: true
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        contact_phone:
+          type: string
+          maxLength: 20
+        is_verified:
+          type: boolean
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedFarmerProfile:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        user:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          readOnly: true
+        village:
+          type: string
+          maxLength: 120
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        pincode:
+          type: string
+          maxLength: 10
+        farm_size_acres:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,6}(?:\.\d{0,2})?$
+        location_consent:
+          type: boolean
+        latitude:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,3}(?:\.\d{0,6})?$
+          nullable: true
+        longitude:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,3}(?:\.\d{0,6})?$
+          nullable: true
+        verification_status:
+          allOf:
+          - $ref: '#/components/schemas/VerificationStatusEnum'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedFpoMembership:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        farmer:
+          type: integer
+          readOnly: true
+        farmer_username:
+          type: string
+          readOnly: true
+        fpo:
+          type: integer
+        fpo_name:
+          type: string
+          readOnly: true
+        status:
+          allOf:
+          - $ref: '#/components/schemas/StatusAf7Enum'
+          readOnly: true
+        verified_by:
+          type: integer
+          readOnly: true
+          nullable: true
+        verified_at:
+          type: string
+          format: date-time
+          readOnly: true
+          nullable: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedNotification:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        title:
+          type: string
+          readOnly: true
+        message:
+          type: string
+          readOnly: true
+        is_read:
+          type: boolean
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedPriceReference:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        crop:
+          type: integer
+        crop_name:
+          type: string
+          readOnly: true
+        market_name:
+          type: string
+          maxLength: 120
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        unit:
+          $ref: '#/components/schemas/UnitEnum'
+        min_price:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        max_price:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        modal_price:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        msp_price:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+          nullable: true
+        source:
+          type: string
+          maxLength: 120
+        recorded_at:
+          type: string
+          format: date-time
+        is_simulated:
+          type: boolean
+    PatchedQualityChecklist:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        category:
+          type: integer
+        category_name:
+          type: string
+          readOnly: true
+        criteria:
+          description: List of 5 quality parameters scored 1-5.
+    PatchedQualityVerification:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        listing:
+          type: integer
+        crop_name:
+          type: string
+          readOnly: true
+        verifier:
+          type: integer
+          readOnly: true
+        verifier_username:
+          type: string
+          readOnly: true
+        checklist_scores: {}
+        quality_grade:
+          $ref: '#/components/schemas/QualityGradeEnum'
+        outcome:
+          $ref: '#/components/schemas/OutcomeEnum'
+        remarks:
+          type: string
+        verified_at:
+          type: string
+          format: date-time
+          readOnly: true
+          nullable: true
+        evidence_items:
+          type: array
+          items:
+            $ref: '#/components/schemas/QualityEvidence'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedShipment:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        transporter:
+          type: integer
+          nullable: true
+        vehicle:
+          type: integer
+          nullable: true
+        vehicle_reg:
+          type: string
+          readOnly: true
+        orders:
+          type: array
+          items:
+            type: integer
+        total_load_kg:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        status:
+          $ref: '#/components/schemas/ShipmentStatusEnum'
+        route_method:
+          $ref: '#/components/schemas/RouteMethodEnum'
+        estimated_distance_km:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,6}(?:\.\d{0,2})?$
+          nullable: true
+        estimated_duration_hours:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,4}(?:\.\d{0,2})?$
+          nullable: true
+        stops:
+          type: array
+          items:
+            $ref: '#/components/schemas/ShipmentStop'
+          readOnly: true
+        delivery_confirmation:
+          allOf:
+          - $ref: '#/components/schemas/DeliveryConfirmation'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedStorageFacility:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        name:
+          type: string
+          maxLength: 150
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        supported_crops:
+          type: string
+          maxLength: 250
+        total_capacity_kg:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        available_capacity_kg:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        temperature_range_c:
+          type: string
+          maxLength: 40
+        charge_per_kg_per_day:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,4}(?:\.\d{0,2})?$
+        is_demo_partner:
+          type: boolean
+    PatchedStorageReservation:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        facility:
+          type: integer
+        facility_name:
+          type: string
+          readOnly: true
+        farmer:
+          type: integer
+          readOnly: true
+        crop_name:
+          type: string
+          maxLength: 100
+        quantity_kg:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        start_date:
+          type: string
+          format: date
+        end_date:
+          type: string
+          format: date
+        status:
+          allOf:
+          - $ref: '#/components/schemas/StorageReservationStatusEnum'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedTransporterProfile:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        user:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          readOnly: true
+        company_name:
+          type: string
+          maxLength: 150
+        license_number:
+          type: string
+          maxLength: 60
+        base_district:
+          type: string
+          maxLength: 100
+        base_state:
+          type: string
+          maxLength: 100
+        is_available:
+          type: boolean
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedUser:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          readOnly: true
+          description: Required. 150 characters or fewer. Letters, digits and @/./+/-/_
+            only.
+        email:
+          title: Email address
+          oneOf:
+          - type: string
+            format: email
+            maxLength: 254
+          - type: string
+            maxLength: 0
+        first_name:
+          type: string
+          maxLength: 150
+        last_name:
+          type: string
+          maxLength: 150
+        phone:
+          type: string
+          nullable: true
+          maxLength: 20
+        role:
+          allOf:
+          - $ref: '#/components/schemas/Role00eEnum'
+          readOnly: true
+        preferred_language:
+          $ref: '#/components/schemas/PreferredLanguageEnum'
+        is_verified:
+          type: boolean
+          readOnly: true
+        date_joined:
+          type: string
+          format: date-time
+          readOnly: true
+    PatchedVehicle:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        transporter:
+          type: integer
+          readOnly: true
+        registration_number:
+          type: string
+          maxLength: 32
+        vehicle_type:
+          type: string
+          maxLength: 60
+        capacity_kg:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        is_refrigerated:
+          type: boolean
+        is_active:
+          type: boolean
+    Payment:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        order:
+          type: integer
+        order_number:
+          type: string
+          readOnly: true
+        amount:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,12}(?:\.\d{0,2})?$
+          readOnly: true
+        transaction_reference:
+          type: string
+          readOnly: true
+        idempotency_key:
+          type: string
+          nullable: true
+          maxLength: 64
+        status:
+          allOf:
+          - $ref: '#/components/schemas/PaymentStatusEnum'
+          readOnly: true
+        provider_mode:
+          type: string
+          readOnly: true
+        is_simulated:
+          type: boolean
+          readOnly: true
+        events:
+          type: array
+          items:
+            $ref: '#/components/schemas/PaymentEvent'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - amount
+      - created_at
+      - events
+      - id
+      - is_simulated
+      - order
+      - order_number
+      - provider_mode
+      - status
+      - transaction_reference
+    PaymentEvent:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        event_type:
+          type: string
+          maxLength: 40
+        notes:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - event_type
+      - id
+    PaymentStatusEnum:
+      enum:
+      - INITIATED
+      - CAPTURED
+      - SETTLED
+      - REFUNDED
+      - FAILED
+      type: string
+      description: |-
+        * `INITIATED` - Initiated
+        * `CAPTURED` - Captured (Sandbox)
+        * `SETTLED` - Settled to Seller
+        * `REFUNDED` - Refunded
+        * `FAILED` - Failed
+    PreferredLanguageEnum:
+      enum:
+      - en
+      - ta
+      - hi
+      type: string
+      description: |-
+        * `en` - English
+        * `ta` - Tamil
+        * `hi` - Hindi
+    PriceReference:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        crop:
+          type: integer
+        crop_name:
+          type: string
+          readOnly: true
+        market_name:
+          type: string
+          maxLength: 120
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        unit:
+          $ref: '#/components/schemas/UnitEnum'
+        min_price:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        max_price:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        modal_price:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        msp_price:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+          nullable: true
+        source:
+          type: string
+          maxLength: 120
+        recorded_at:
+          type: string
+          format: date-time
+        is_simulated:
+          type: boolean
+      required:
+      - crop
+      - crop_name
+      - district
+      - id
+      - market_name
+      - max_price
+      - min_price
+      - modal_price
+      - recorded_at
+      - state
+    QualityChecklist:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        category:
+          type: integer
+        category_name:
+          type: string
+          readOnly: true
+        criteria:
+          description: List of 5 quality parameters scored 1-5.
+      required:
+      - category
+      - category_name
+      - id
+    QualityEvidence:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        verification:
+          type: integer
+          readOnly: true
+        evidence_file:
+          type: string
+          format: uri
+        caption:
+          type: string
+          maxLength: 150
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - evidence_file
+      - id
+      - verification
+    QualityGradeEnum:
+      enum:
+      - A
+      - B
+      - C
+      - UNGRADED
+      type: string
+      description: |-
+        * `A` - Grade A (Premium)
+        * `B` - Grade B (Standard)
+        * `C` - Grade C (Fair)
+        * `UNGRADED` - Ungraded
+    QualityVerification:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        listing:
+          type: integer
+        crop_name:
+          type: string
+          readOnly: true
+        verifier:
+          type: integer
+          readOnly: true
+        verifier_username:
+          type: string
+          readOnly: true
+        checklist_scores: {}
+        quality_grade:
+          $ref: '#/components/schemas/QualityGradeEnum'
+        outcome:
+          $ref: '#/components/schemas/OutcomeEnum'
+        remarks:
+          type: string
+        verified_at:
+          type: string
+          format: date-time
+          readOnly: true
+          nullable: true
+        evidence_items:
+          type: array
+          items:
+            $ref: '#/components/schemas/QualityEvidence'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - crop_name
+      - evidence_items
+      - id
+      - listing
+      - verified_at
+      - verifier
+      - verifier_username
+    Rating:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        order:
+          type: integer
+        rater:
+          type: integer
+          readOnly: true
+        rater_username:
+          type: string
+          readOnly: true
+        ratee:
+          type: integer
+        ratee_username:
+          type: string
+          readOnly: true
+        score:
+          type: integer
+          maximum: 5
+          minimum: 1
+        comment:
+          type: string
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - id
+      - order
+      - ratee
+      - ratee_username
+      - rater
+      - rater_username
+      - score
+    Register:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          description: Required. 150 characters or fewer. Letters, digits and @/./+/-/_
+            only.
+          pattern: ^[\w.@+-]+$
+          maxLength: 150
+        email:
+          title: Email address
+          oneOf:
+          - type: string
+            format: email
+            maxLength: 254
+          - type: string
+            maxLength: 0
+        password:
+          type: string
+          writeOnly: true
+        first_name:
+          type: string
+          maxLength: 150
+        last_name:
+          type: string
+          maxLength: 150
+        phone:
+          type: string
+          nullable: true
+          maxLength: 20
+        role:
+          allOf:
+          - $ref: '#/components/schemas/RegisterRoleEnum'
+          default: BUYER
+        preferred_language:
+          $ref: '#/components/schemas/PreferredLanguageEnum'
+      required:
+      - id
+      - password
+      - username
+    RegisterRoleEnum:
+      enum:
+      - FARMER
+      - FPO_MANAGER
+      - BUYER
+      - TRANSPORTER
+      type: string
+      description: |-
+        * `FARMER` - Farmer
+        * `FPO_MANAGER` - FPO Manager
+        * `BUYER` - Buyer
+        * `TRANSPORTER` - Transporter
+    Role00eEnum:
+      enum:
+      - FARMER
+      - FPO_MANAGER
+      - BUYER
+      - TRANSPORTER
+      - ADMIN
+      type: string
+      description: |-
+        * `FARMER` - Farmer
+        * `FPO_MANAGER` - FPO Manager
+        * `BUYER` - Buyer
+        * `TRANSPORTER` - Transporter
+        * `ADMIN` - Administrator
+    RouteMethodEnum:
+      enum:
+      - CALCULATED
+      - ESTIMATED
+      - MANUALLY_ASSIGNED
+      - SIMULATED
+      type: string
+      description: |-
+        * `CALCULATED` - Calculated (GPS Nearest-Neighbor)
+        * `ESTIMATED` - Estimated (District Fallback)
+        * `MANUALLY_ASSIGNED` - Manually Assigned
+        * `SIMULATED` - Simulated
+    Shipment:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        transporter:
+          type: integer
+          nullable: true
+        vehicle:
+          type: integer
+          nullable: true
+        vehicle_reg:
+          type: string
+          readOnly: true
+        orders:
+          type: array
+          items:
+            type: integer
+        total_load_kg:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        status:
+          $ref: '#/components/schemas/ShipmentStatusEnum'
+        route_method:
+          $ref: '#/components/schemas/RouteMethodEnum'
+        estimated_distance_km:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,6}(?:\.\d{0,2})?$
+          nullable: true
+        estimated_duration_hours:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,4}(?:\.\d{0,2})?$
+          nullable: true
+        stops:
+          type: array
+          items:
+            $ref: '#/components/schemas/ShipmentStop'
+          readOnly: true
+        delivery_confirmation:
+          allOf:
+          - $ref: '#/components/schemas/DeliveryConfirmation'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - delivery_confirmation
+      - id
+      - stops
+      - vehicle_reg
+    ShipmentStatusEnum:
+      enum:
+      - ASSIGNED
+      - ACCEPTED
+      - PICKED_UP
+      - IN_TRANSIT
+      - DELIVERED
+      - CANCELLED
+      type: string
+      description: |-
+        * `ASSIGNED` - Assigned
+        * `ACCEPTED` - Accepted by Transporter
+        * `PICKED_UP` - Picked Up
+        * `IN_TRANSIT` - In Transit
+        * `DELIVERED` - Delivered
+        * `CANCELLED` - Cancelled
+    ShipmentStop:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        order:
+          type: integer
+        stop_type:
+          $ref: '#/components/schemas/StopTypeEnum'
+        sequence:
+          type: integer
+          maximum: 9223372036854775807
+          minimum: 0
+          format: int64
+        location_label:
+          type: string
+          maxLength: 200
+        latitude:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,3}(?:\.\d{0,6})?$
+          nullable: true
+        longitude:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,3}(?:\.\d{0,6})?$
+          nullable: true
+        completed_at:
+          type: string
+          format: date-time
+          nullable: true
+      required:
+      - id
+      - location_label
+      - order
+      - sequence
+      - stop_type
+    StatusAf7Enum:
+      enum:
+      - PENDING
+      - VERIFIED
+      - REJECTED
+      type: string
+      description: |-
+        * `PENDING` - Pending
+        * `VERIFIED` - Verified
+        * `REJECTED` - Rejected
+    StopTypeEnum:
+      enum:
+      - PICKUP
+      - DELIVERY
+      type: string
+      description: |-
+        * `PICKUP` - Farm Pickup
+        * `DELIVERY` - Buyer Delivery
+    StorageFacility:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        name:
+          type: string
+          maxLength: 150
+        district:
+          type: string
+          maxLength: 100
+        state:
+          type: string
+          maxLength: 100
+        supported_crops:
+          type: string
+          maxLength: 250
+        total_capacity_kg:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        available_capacity_kg:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        temperature_range_c:
+          type: string
+          maxLength: 40
+        charge_per_kg_per_day:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,4}(?:\.\d{0,2})?$
+        is_demo_partner:
+          type: boolean
+      required:
+      - available_capacity_kg
+      - charge_per_kg_per_day
+      - district
+      - id
+      - name
+      - state
+      - supported_crops
+      - total_capacity_kg
+    StorageReservation:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        facility:
+          type: integer
+        facility_name:
+          type: string
+          readOnly: true
+        farmer:
+          type: integer
+          readOnly: true
+        crop_name:
+          type: string
+          maxLength: 100
+        quantity_kg:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,10}(?:\.\d{0,2})?$
+        start_date:
+          type: string
+          format: date
+        end_date:
+          type: string
+          format: date
+        status:
+          allOf:
+          - $ref: '#/components/schemas/StorageReservationStatusEnum'
+          readOnly: true
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - created_at
+      - crop_name
+      - end_date
+      - facility
+      - facility_name
+      - farmer
+      - id
+      - quantity_kg
+      - start_date
+      - status
+    StorageReservationStatusEnum:
+      enum:
+      - REQUESTED
+      - ACTIVE
+      - EXITED
+      - CANCELLED
+      type: string
+      description: |-
+        * `REQUESTED` - Requested
+        * `ACTIVE` - Active
+        * `EXITED` - Exited
+        * `CANCELLED` - Cancelled
+    TokenObtainPair:
+      type: object
+      properties:
+        username:
+          type: string
+          writeOnly: true
+        password:
+          type: string
+          writeOnly: true
+        access:
+          type: string
+          readOnly: true
+        refresh:
+          type: string
+          readOnly: true
+      required:
+      - access
+      - password
+      - refresh
+      - username
+    TokenRefresh:
+      type: object
+      properties:
+        access:
+          type: string
+          readOnly: true
+        refresh:
+          type: string
+      required:
+      - access
+      - refresh
+    TransporterProfile:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        user:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          readOnly: true
+        company_name:
+          type: string
+          maxLength: 150
+        license_number:
+          type: string
+          maxLength: 60
+        base_district:
+          type: string
+          maxLength: 100
+        base_state:
+          type: string
+          maxLength: 100
+        is_available:
+          type: boolean
+        created_at:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - base_district
+      - base_state
+      - created_at
+      - id
+      - license_number
+      - user
+      - username
+    UnitEnum:
+      enum:
+      - kg
+      - quintal
+      - ton
+      type: string
+      description: |-
+        * `kg` - Kilogram (kg)
+        * `quintal` - Quintal (100 kg)
+        * `ton` - Metric Ton (1000 kg)
+    User:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        username:
+          type: string
+          readOnly: true
+          description: Required. 150 characters or fewer. Letters, digits and @/./+/-/_
+            only.
+        email:
+          title: Email address
+          oneOf:
+          - type: string
+            format: email
+            maxLength: 254
+          - type: string
+            maxLength: 0
+        first_name:
+          type: string
+          maxLength: 150
+        last_name:
+          type: string
+          maxLength: 150
+        phone:
+          type: string
+          nullable: true
+          maxLength: 20
+        role:
+          allOf:
+          - $ref: '#/components/schemas/Role00eEnum'
+          readOnly: true
+        preferred_language:
+          $ref: '#/components/schemas/PreferredLanguageEnum'
+        is_verified:
+          type: boolean
+          readOnly: true
+        date_joined:
+          type: string
+          format: date-time
+          readOnly: true
+      required:
+      - date_joined
+      - id
+      - is_verified
+      - role
+      - username
+    Vehicle:
+      type: object
+      properties:
+        id:
+          type: integer
+          readOnly: true
+        transporter:
+          type: integer
+          readOnly: true
+        registration_number:
+          type: string
+          maxLength: 32
+        vehicle_type:
+          type: string
+          maxLength: 60
+        capacity_kg:
+          type: string
+          format: decimal
+          pattern: ^-?\d{0,8}(?:\.\d{0,2})?$
+        is_refrigerated:
+          type: boolean
+        is_active:
+          type: boolean
+      required:
+      - capacity_kg
+      - id
+      - registration_number
+      - transporter
+      - vehicle_type
+    VerificationStatusEnum:
+      enum:
+      - PENDING
+      - VERIFIED
+      - REJECTED
+      type: string
+      description: |-
+        * `PENDING` - Pending
+        * `VERIFIED` - Verified
+        * `REJECTED` - Rejected
+  securitySchemes:
+    jwtAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
